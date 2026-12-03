@@ -4,12 +4,13 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-02 · **Papers:** 118 · **Unique arXiv IDs:** 118
+**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 119 · **Unique arXiv IDs:** 119
 
 ## 2026-11
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-11-30 | [SwapBot In The Wild: Learning Complex Robot Manipulation with Sensorized Tool-Centric End-Effectors](https://arxiv.org/abs/2612.00125) | Yunchu Zhang, Yuchen Yang, Ryan Ruihan Gao, et al. | cs.RO | In-the-Wild Teaching | [abs](https://arxiv.org/abs/2612.00125) / [pdf](https://arxiv.org/pdf/2612.00125) |
 | 2026-11-27 | [MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation](https://arxiv.org/abs/2611.37034) | Wen Xiao, Shihao Zhou, Jian Qiao, et al. | cs.RO | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2611.37034) / [pdf](https://arxiv.org/pdf/2611.37034) |
 | 2026-11-26 | [SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices](https://arxiv.org/abs/2611.35507) | Jiafeng Xu, Qi Li, Xinke Chai, et al. | cs.RO | Universal Manipulation Interface, Handheld Gripper, Robot-Free Demonstration | [abs](https://arxiv.org/abs/2611.35507) / [pdf](https://arxiv.org/pdf/2611.35507) |
 | 2026-11-25 | [CamAct: Learning Robotic Manipulation from In-the-Wild Videos via Camera Motion](https://arxiv.org/abs/2611.34257) | Haoming Gu, Yunpeng Qing, Zhi Hou, et al. | cs.RO | In-the-Wild Teaching | [abs](https://arxiv.org/abs/2611.34257) / [pdf](https://arxiv.org/pdf/2611.34257) |

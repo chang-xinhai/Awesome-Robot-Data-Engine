@@ -4,12 +4,34 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-02 · **Papers:** 2693 · **Unique arXiv IDs:** 2693
+**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 2710 · **Unique arXiv IDs:** 2710
+
+## 2026-12
+
+| Date | Paper | Authors | Categories | Matched signals | Links |
+| :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-01 | [ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting](https://arxiv.org/abs/2612.02194) | Jin-Chuan Shi, Yangjinhui Xu, Liyang Li, et al. | cs.RO | Affordance / Contact | [abs](https://arxiv.org/abs/2612.02194) / [pdf](https://arxiv.org/pdf/2612.02194) |
+| 2026-12-01 | [RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation](https://arxiv.org/abs/2612.02003) | Wenshuo Chen, Kan Cheng, Zhenhao Wang, et al. | cs.CV, cs.RO | Egocentric | [abs](https://arxiv.org/abs/2612.02003) / [pdf](https://arxiv.org/pdf/2612.02003) |
+| 2026-12-01 | [CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts](https://arxiv.org/abs/2612.01901) | Zeyu Guo, Cong Wan, Zhihui Cai, et al. | cs.RO | Human Demonstration | [abs](https://arxiv.org/abs/2612.01901) / [pdf](https://arxiv.org/pdf/2612.01901) |
+| 2026-12-01 | [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) | Tengjie Zhu, Guanzhu Ren, Tianshuo Yang, et al. | cs.RO | Human Demonstration | [abs](https://arxiv.org/abs/2612.01678) / [pdf](https://arxiv.org/pdf/2612.01678) |
+| 2026-12-01 | [Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data](https://arxiv.org/abs/2612.01632) | Zhuo Chen, Yuyu Yang, Heyang Zhang, et al. | cs.RO | Egocentric, Human Video, Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.01632) / [pdf](https://arxiv.org/pdf/2612.01632) |
+| 2026-12-01 | [EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants](https://arxiv.org/abs/2612.01461) | Chaeyoung Jung, Juil Koo, Kim Jun-Seong, et al. | cs.CV | Egocentric | [abs](https://arxiv.org/abs/2612.01461) / [pdf](https://arxiv.org/pdf/2612.01461) |
+| 2026-12-01 | [DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation](https://arxiv.org/abs/2612.01411) | Junbin Xie, Kaixi Zhou, Zhuo Li, et al. | cs.CV | Egocentric, Hand-Object Interaction, Human Video, Human Demonstration | [abs](https://arxiv.org/abs/2612.01411) / [pdf](https://arxiv.org/pdf/2612.01411) |
+| 2026-12-01 | [DexFaith: Faithful Dexterous Replay from Monocular Videos via Metric Anchoring and Replay Verification](https://arxiv.org/abs/2612.01407) | Ruitong Tian, Xianyao Li, David Safin, et al. | cs.RO | Hand-Object Interaction, Human Video | [abs](https://arxiv.org/abs/2612.01407) / [pdf](https://arxiv.org/pdf/2612.01407) |
+| 2026-12-01 | [RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video](https://arxiv.org/abs/2612.01173) | Wenqi Jia, Junho Kim, James Matthew Rehg | cs.CV | Egocentric, Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.01173) / [pdf](https://arxiv.org/pdf/2612.01173) |
+| 2026-12-01 | [3D Manipulation Sketches Make Robot Data Generation Controllable](https://arxiv.org/abs/2612.01057) | Yangtao Chen, Chuan Mao, Zijun Pan, et al. | cs.RO | Human Video | [abs](https://arxiv.org/abs/2612.01057) / [pdf](https://arxiv.org/pdf/2612.01057) |
+| 2026-12-01 | [Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](https://arxiv.org/abs/2612.00978) | Shan You, Fei Wang, Wenhao Li, et al. | cs.AI, cs.RO | Egocentric | [abs](https://arxiv.org/abs/2612.00978) / [pdf](https://arxiv.org/pdf/2612.00978) |
+| 2026-12-01 | [RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory](https://arxiv.org/abs/2612.00920) | Sparsh Rastogi, Toan Nguyen, Chinmaya Panigrahy, et al. | cs.CV, cs.AI, cs.ET | Egocentric | [abs](https://arxiv.org/abs/2612.00920) / [pdf](https://arxiv.org/pdf/2612.00920) |
+| 2026-12-01 | [DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation](https://arxiv.org/abs/2612.00916) | Yuheng Zhao, Jianshu Hu, Zhiyuan Guan, et al. | cs.RO | Egocentric | [abs](https://arxiv.org/abs/2612.00916) / [pdf](https://arxiv.org/pdf/2612.00916) |
+| 2026-12-01 | [GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning](https://arxiv.org/abs/2612.00853) | Risa Shinoda, Wei Guo, Masashi Hatano, et al. | cs.CV | Egocentric | [abs](https://arxiv.org/abs/2612.00853) / [pdf](https://arxiv.org/pdf/2612.00853) |
+| 2026-12-01 | [Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments](https://arxiv.org/abs/2612.00657) | Lixuan He, Howard Ji, Howard Xiao, et al. | cs.RO | Human Video | [abs](https://arxiv.org/abs/2612.00657) / [pdf](https://arxiv.org/pdf/2612.00657) |
 
 ## 2026-11
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-11-30 | [TracksTo4DGS: Feed-Forward 4D Gaussian Splatting from Dense Tracks](https://arxiv.org/abs/2612.00210) | Leo Segre, Yoad Tewel, Gal Chechik, et al. | cs.CV | Egocentric | [abs](https://arxiv.org/abs/2612.00210) / [pdf](https://arxiv.org/pdf/2612.00210) |
+| 2026-11-30 | [SwapBot In The Wild: Learning Complex Robot Manipulation with Sensorized Tool-Centric End-Effectors](https://arxiv.org/abs/2612.00125) | Yunchu Zhang, Yuchen Yang, Ryan Ruihan Gao, et al. | cs.RO | Human Video, Human Demonstration | [abs](https://arxiv.org/abs/2612.00125) / [pdf](https://arxiv.org/pdf/2612.00125) |
 | 2026-11-30 | [Reciprocal World Models: Mutual Refinement of Planning and Imagination](https://arxiv.org/abs/2611.41827) | Yifei Dong, Fengyi Wu, Yetong Sha, et al. | cs.AI, cs.CV | Egocentric | [abs](https://arxiv.org/abs/2611.41827) / [pdf](https://arxiv.org/pdf/2611.41827) |
 | 2026-11-30 | [Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors](https://arxiv.org/abs/2611.41803) | Hang Ye, Yuan Xu, Baiting Zhan, et al. | cs.CV, cs.RO | Hand-Object Interaction, Human-to-Robot, Affordance / Contact | [abs](https://arxiv.org/abs/2611.41803) / [pdf](https://arxiv.org/pdf/2611.41803) |
 | 2026-11-30 | [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797) | Siyuan Hu, Haiwen Diao, Kairui Hu, et al. | cs.RO, cs.CV | Human Demonstration | [abs](https://arxiv.org/abs/2611.41797) / [pdf](https://arxiv.org/pdf/2611.41797) |
