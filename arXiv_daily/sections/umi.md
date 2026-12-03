@@ -4,7 +4,13 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 119 · **Unique arXiv IDs:** 119
+**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 120 · **Unique arXiv IDs:** 120
+
+## 2026-12
+
+| Date | Paper | Authors | Categories | Matched signals | Links |
+| :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-01 | [EXOperation: Teaching a Dexterous Robot Hand from Within](https://arxiv.org/abs/2612.02910) | Hughson Wong, Hongyi Fan, Yue Yang, et al. | cs.RO | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.02910) / [pdf](https://arxiv.org/pdf/2612.02910) |
 
 ## 2026-11
 
