@@ -4,12 +4,13 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 120 · **Unique arXiv IDs:** 120
+**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 121 · **Unique arXiv IDs:** 121
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-03 | [Isaac 0.5: Percepts Scale Control](https://arxiv.org/abs/2612.07098) | Perceptron Team | cs.CV | Universal Manipulation Interface, Handheld Gripper | [abs](https://arxiv.org/abs/2612.07098) / [pdf](https://arxiv.org/pdf/2612.07098) |
 | 2026-12-01 | [EXOperation: Teaching a Dexterous Robot Hand from Within](https://arxiv.org/abs/2612.02910) | Hughson Wong, Hongyi Fan, Yue Yang, et al. | cs.RO | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.02910) / [pdf](https://arxiv.org/pdf/2612.02910) |
 
 ## 2026-11

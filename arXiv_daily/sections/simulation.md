@@ -4,12 +4,20 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 3363 · **Unique arXiv IDs:** 3363
+**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 3371 · **Unique arXiv IDs:** 3371
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-04 | [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](https://arxiv.org/abs/2612.07980) | Jaden Park, Yiqun Mei, Yong Jae Lee, et al. | cs.RO, cs.AI | Simulation Data | [abs](https://arxiv.org/abs/2612.07980) / [pdf](https://arxiv.org/pdf/2612.07980) |
+| 2026-12-04 | [AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models](https://arxiv.org/abs/2612.07450) | Shichao Fan, Kun Wu, Zhuo Zhou, et al. | cs.RO | Synthetic Sensor | [abs](https://arxiv.org/abs/2612.07450) / [pdf](https://arxiv.org/pdf/2612.07450) |
+| 2026-12-04 | [Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour](https://arxiv.org/abs/2612.07133) | Haizhou Wang, Yiting He, Chaoyue Xing, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.07133) / [pdf](https://arxiv.org/pdf/2612.07133) |
+| 2026-12-04 | [BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies](https://arxiv.org/abs/2612.07080) | Zheng Sun, Ge Wang, Mingkai Jia, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.07080) / [pdf](https://arxiv.org/pdf/2612.07080) |
+| 2026-12-04 | [EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model](https://arxiv.org/abs/2612.07016) | Yitong Li, Zhen Luo, Luyang Mei, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.07016) / [pdf](https://arxiv.org/pdf/2612.07016) |
+| 2026-12-04 | [AnyAmber++: Diffusion Filtering with Recurrent Conditioning for Versatile Anonymous Bearing and Range based Localization](https://arxiv.org/abs/2612.06974) | Si Wang, Yanjun Cao, Haojian Lu, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.06974) / [pdf](https://arxiv.org/pdf/2612.06974) |
+| 2026-12-04 | [SHARP: Surgical Hybrid Asymmetric Residual Policy with Visuomotor Reinforcement Learning](https://arxiv.org/abs/2612.06973) | Jin Wu, Jianshu Hu, Chonlam Ho, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.06973) / [pdf](https://arxiv.org/pdf/2612.06973) |
+| 2026-12-03 | [Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints](https://arxiv.org/abs/2612.06487) | Leon Sievers, Berthold Bäuml | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.06487) / [pdf](https://arxiv.org/pdf/2612.06487) |
 | 2026-12-03 | [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](https://arxiv.org/abs/2612.06297) | Mingfei Chen, Amrita Mazumdar, Elie Aljalbout, et al. | cs.RO, cs.AI, cs.CV | Sim-to-Real | [abs](https://arxiv.org/abs/2612.06297) / [pdf](https://arxiv.org/pdf/2612.06297) |
 | 2026-12-03 | [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) | Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.06252) / [pdf](https://arxiv.org/pdf/2612.06252) |
 | 2026-12-03 | [Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients](https://arxiv.org/abs/2612.06199) | Tianhao Zang, Pengfei Zhou, Hanyu Zhou, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.06199) / [pdf](https://arxiv.org/pdf/2612.06199) |

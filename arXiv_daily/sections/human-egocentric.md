@@ -4,12 +4,24 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 2755 · **Unique arXiv IDs:** 2755
+**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 2767 · **Unique arXiv IDs:** 2767
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-04 | [Tracking-by-text: Supplementing Appearance-based Object Trackers with Textual Memory](https://arxiv.org/abs/2612.07918) | Aarush Umap, Bharath Hariharan | cs.CV | Egocentric, Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.07918) / [pdf](https://arxiv.org/pdf/2612.07918) |
+| 2026-12-04 | [MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control](https://arxiv.org/abs/2612.07741) | Chenchang Li, Wanxin Jin, Haoyong Yu | cs.RO | Human Demonstration, Human-to-Robot, Affordance / Contact | [abs](https://arxiv.org/abs/2612.07741) / [pdf](https://arxiv.org/pdf/2612.07741) |
+| 2026-12-04 | [EgoNavFlow: Generative Egocentric Forecasting for Indoor Wayfinding](https://arxiv.org/abs/2612.07645) | Lin Che, Ming Yan, Elina Scheiring, et al. | cs.CV | Egocentric, First-Person | [abs](https://arxiv.org/abs/2612.07645) / [pdf](https://arxiv.org/pdf/2612.07645) |
+| 2026-12-04 | [BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance](https://arxiv.org/abs/2612.07612) | Kanchana Ranasinghe, Artemis Panagopoulou, Wenting Zhao, et al. | cs.CV | Egocentric | [abs](https://arxiv.org/abs/2612.07612) / [pdf](https://arxiv.org/pdf/2612.07612) |
+| 2026-12-04 | [MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction](https://arxiv.org/abs/2612.07365) | Weijin Lv, Chaozheng Guo, Guodong Wang, et al. | cs.CV, cs.RO | Egocentric, Hand-Object Interaction, Tracking / Reconstruction, Affordance / Contact | [abs](https://arxiv.org/abs/2612.07365) / [pdf](https://arxiv.org/pdf/2612.07365) |
+| 2026-12-04 | [STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning](https://arxiv.org/abs/2612.07222) | Yuanfan Xu, Zhehao Xu, Shurui Zheng, et al. | cs.RO, cs.CV | Egocentric, Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.07222) / [pdf](https://arxiv.org/pdf/2612.07222) |
+| 2026-12-04 | [Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour](https://arxiv.org/abs/2612.07133) | Haizhou Wang, Yiting He, Chaoyue Xing, et al. | cs.RO | Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.07133) / [pdf](https://arxiv.org/pdf/2612.07133) |
+| 2026-12-04 | [T4D: Comprehending the Dynamic World with MLLMs](https://arxiv.org/abs/2612.07012) | Yidan Zhang, Zeyu Jin, Ruiyang Wu, et al. | cs.CV | Egocentric | [abs](https://arxiv.org/abs/2612.07012) / [pdf](https://arxiv.org/pdf/2612.07012) |
+| 2026-12-04 | [AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments](https://arxiv.org/abs/2612.06980) | Andrew Ting Yan Li, Zhelin Yang, Quentin Rouxel, et al. | cs.RO | Human Video | [abs](https://arxiv.org/abs/2612.06980) / [pdf](https://arxiv.org/pdf/2612.06980) |
+| 2026-12-04 | [CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation](https://arxiv.org/abs/2612.06923) | Zhixing Zhang, Yinhuai Wang, Zixuan Zhuang, et al. | cs.RO | Egocentric | [abs](https://arxiv.org/abs/2612.06923) / [pdf](https://arxiv.org/pdf/2612.06923) |
+| 2026-12-04 | [GazeWAM: Intent-Aware Egocentric World Action Models](https://arxiv.org/abs/2612.06653) | Dongze Wu, Lingni Ma, Yao Xie, et al. | cs.CV | Egocentric | [abs](https://arxiv.org/abs/2612.06653) / [pdf](https://arxiv.org/pdf/2612.06653) |
+| 2026-12-03 | [Isaac 0.5: Percepts Scale Control](https://arxiv.org/abs/2612.07098) | Perceptron Team | cs.CV | Egocentric | [abs](https://arxiv.org/abs/2612.07098) / [pdf](https://arxiv.org/pdf/2612.07098) |
 | 2026-12-03 | [EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture](https://arxiv.org/abs/2612.06320) | Wataru Ikeda, Ryosuke Hori, Mariko Isogawa, et al. | cs.CV | Egocentric, Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.06320) / [pdf](https://arxiv.org/pdf/2612.06320) |
 | 2026-12-03 | [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](https://arxiv.org/abs/2612.06297) | Mingfei Chen, Amrita Mazumdar, Elie Aljalbout, et al. | cs.RO, cs.AI, cs.CV | Egocentric, Human Video, Human Demonstration | [abs](https://arxiv.org/abs/2612.06297) / [pdf](https://arxiv.org/pdf/2612.06297) |
 | 2026-12-03 | [Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay](https://arxiv.org/abs/2612.06274) | Zhewen Zheng, Simon Minami, Jyun-Ting Song, et al. | cs.CV | Egocentric, Hand-Object Interaction, Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.06274) / [pdf](https://arxiv.org/pdf/2612.06274) |

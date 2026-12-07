@@ -4,12 +4,20 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 2931 · **Unique arXiv IDs:** 2931
+**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 2939 · **Unique arXiv IDs:** 2939
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-04 | [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](https://arxiv.org/abs/2612.07980) | Jaden Park, Yiqun Mei, Yong Jae Lee, et al. | cs.RO, cs.AI | Autonomous Collection | [abs](https://arxiv.org/abs/2612.07980) / [pdf](https://arxiv.org/pdf/2612.07980) |
+| 2026-12-04 | [Denoising Predictive Coding: End-to-End Generative World Models](https://arxiv.org/abs/2612.07941) | Dongwon Kim, Yeho Gwon, Gawon Seo, et al. | cs.CV, cs.AI, cs.RO | Robot Dataset | [abs](https://arxiv.org/abs/2612.07941) / [pdf](https://arxiv.org/pdf/2612.07941) |
+| 2026-12-04 | [MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control](https://arxiv.org/abs/2612.07741) | Chenchang Li, Wanxin Jin, Haoyong Yu | cs.RO | Data Collection | [abs](https://arxiv.org/abs/2612.07741) / [pdf](https://arxiv.org/pdf/2612.07741) |
+| 2026-12-04 | [MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction](https://arxiv.org/abs/2612.07365) | Weijin Lv, Chaozheng Guo, Guodong Wang, et al. | cs.CV, cs.RO | Data Collection | [abs](https://arxiv.org/abs/2612.07365) / [pdf](https://arxiv.org/pdf/2612.07365) |
+| 2026-12-04 | [TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining](https://arxiv.org/abs/2612.07347) | Junhao Gong, Jiawei Lin, Chenze Yu, et al. | cs.RO, cs.CV | Robot Dataset | [abs](https://arxiv.org/abs/2612.07347) / [pdf](https://arxiv.org/pdf/2612.07347) |
+| 2026-12-04 | [STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning](https://arxiv.org/abs/2612.07222) | Yuanfan Xu, Zhehao Xu, Shurui Zheng, et al. | cs.RO, cs.CV | Teleoperation, Robot Dataset | [abs](https://arxiv.org/abs/2612.07222) / [pdf](https://arxiv.org/pdf/2612.07222) |
+| 2026-12-04 | [Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](https://arxiv.org/abs/2612.06775) | Zhaoqing He, Hang Li, Xian Pu, et al. | cs.RO | Autonomous Collection | [abs](https://arxiv.org/abs/2612.06775) / [pdf](https://arxiv.org/pdf/2612.06775) |
+| 2026-12-03 | [Isaac 0.5: Percepts Scale Control](https://arxiv.org/abs/2612.07098) | Perceptron Team | cs.CV | Teleoperation, Robot Dataset | [abs](https://arxiv.org/abs/2612.07098) / [pdf](https://arxiv.org/pdf/2612.07098) |
 | 2026-12-03 | [Agentic Policies: A Tutorial](https://arxiv.org/abs/2612.06301) | Benjamin A. Christie, Simon Stepputtis, Dylan P. Losey | cs.RO | Robot Dataset | [abs](https://arxiv.org/abs/2612.06301) / [pdf](https://arxiv.org/pdf/2612.06301) |
 | 2026-12-03 | [Compensating for Time Delay in Risk-Sensitive Teleoperation](https://arxiv.org/abs/2612.06236) | Mason O. Smith, Ash Srivastava, Chinmay Amrutkar, et al. | cs.RO, cs.HC | Teleoperation | [abs](https://arxiv.org/abs/2612.06236) / [pdf](https://arxiv.org/pdf/2612.06236) |
 | 2026-12-03 | [WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning](https://arxiv.org/abs/2612.06185) | Zhihao Sun, Xinjiang Wang, Yujian Hu, et al. | cs.RO, cs.CV | Robot Dataset | [abs](https://arxiv.org/abs/2612.06185) / [pdf](https://arxiv.org/pdf/2612.06185) |
