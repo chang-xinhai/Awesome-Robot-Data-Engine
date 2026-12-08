@@ -2,16 +2,16 @@
 
 > A high-recall candidate archive for manual curation into [Awesome Robot Data Engine](../README.md). It is intentionally broader than the curated list.
 
-**Coverage:** 2025-01-01 to 2026-12-08 · **Unique papers:** 7431
+**Coverage:** 2025-01-01 to 2026-12-08 · **Unique papers:** 7511
 
 ## Sections
 
 | Section | Papers | Scope |
 | :------ | -----: | :---- |
-| [Robot-Centric](sections/robot-centric.md) | 2939 | Real-robot collection, teleoperation, intervention, datasets, and processing |
-| [UMI](sections/umi.md) | 121 | Portable manipulation interfaces, robot-free demonstrations, and UMI recovery |
-| [Human / Egocentric](sections/human-egocentric.md) | 2767 | Human video, HOI, tracking, reconstruction, action extraction, and retargeting |
-| [Simulation](sections/simulation.md) | 3371 | Synthetic demonstrations, environments, assets, sensors, and sim–real systems |
+| [Robot-Centric](sections/robot-centric.md) | 2971 | Real-robot collection, teleoperation, intervention, datasets, and processing |
+| [UMI](sections/umi.md) | 123 | Portable manipulation interfaces, robot-free demonstrations, and UMI recovery |
+| [Human / Egocentric](sections/human-egocentric.md) | 2805 | Human video, HOI, tracking, reconstruction, action extraction, and retargeting |
+| [Simulation](sections/simulation.md) | 3405 | Synthetic demonstrations, environments, assets, sensors, and sim–real systems |
 
 A paper is stored once in [`data/papers.json`](data/papers.json) but may appear in multiple generated views. The archive uses arXiv `v1` dates and is updated daily by GitHub Actions. Promotion to the root README is always manual.
 
@@ -19,19 +19,21 @@ A paper is stored once in [`data/papers.json`](data/papers.json) but may appear 
 
 ### Robot-Centric
 
-- 2026-12-04 — [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](https://arxiv.org/abs/2612.07980)
-- 2026-12-04 — [Denoising Predictive Coding: End-to-End Generative World Models](https://arxiv.org/abs/2612.07941)
-- 2026-12-04 — [MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control](https://arxiv.org/abs/2612.07741)
-- 2026-12-04 — [MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction](https://arxiv.org/abs/2612.07365)
-- 2026-12-04 — [TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining](https://arxiv.org/abs/2612.07347)
-- 2026-12-04 — [STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning](https://arxiv.org/abs/2612.07222)
-- 2026-12-04 — [Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](https://arxiv.org/abs/2612.06775)
-- 2026-12-03 — [Isaac 0.5: Percepts Scale Control](https://arxiv.org/abs/2612.07098)
-- 2026-12-03 — [Agentic Policies: A Tutorial](https://arxiv.org/abs/2612.06301)
-- 2026-12-03 — [Compensating for Time Delay in Risk-Sensitive Teleoperation](https://arxiv.org/abs/2612.06236)
+- 2026-12-07 — [GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation](https://arxiv.org/abs/2612.11564)
+- 2026-12-07 — [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://arxiv.org/abs/2612.11498)
+- 2026-12-07 — [RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play](https://arxiv.org/abs/2612.11069)
+- 2026-12-07 — [R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents](https://arxiv.org/abs/2612.11024)
+- 2026-12-07 — [ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer](https://arxiv.org/abs/2612.11007)
+- 2026-12-07 — [OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination](https://arxiv.org/abs/2612.10940)
+- 2026-12-07 — [AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation](https://arxiv.org/abs/2612.10836)
+- 2026-12-07 — [The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies](https://arxiv.org/abs/2612.10781)
+- 2026-12-07 — [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](https://arxiv.org/abs/2612.10741)
+- 2026-12-07 — [ActionCap: Robot Action Logs as Free Supervision for Motion Captioning](https://arxiv.org/abs/2612.10647)
 
 ### UMI
 
+- 2026-12-07 — [ActionCap: Robot Action Logs as Free Supervision for Motion Captioning](https://arxiv.org/abs/2612.10647)
+- 2026-12-05 — [Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller](https://arxiv.org/abs/2612.09232)
 - 2026-12-03 — [Isaac 0.5: Percepts Scale Control](https://arxiv.org/abs/2612.07098)
 - 2026-12-01 — [EXOperation: Teaching a Dexterous Robot Hand from Within](https://arxiv.org/abs/2612.02910)
 - 2026-11-30 — [SwapBot In The Wild: Learning Complex Robot Manipulation with Sensorized Tool-Centric End-Effectors](https://arxiv.org/abs/2612.00125)
@@ -40,34 +42,32 @@ A paper is stored once in [`data/papers.json`](data/papers.json) but may appear 
 - 2026-11-25 — [CamAct: Learning Robotic Manipulation from In-the-Wild Videos via Camera Motion](https://arxiv.org/abs/2611.34257)
 - 2026-11-24 — [Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations](https://arxiv.org/abs/2611.32353)
 - 2026-11-23 — [ViDiHand2: Unifying Video Diffusion Priors and Hand Geometry for 3D Hand Motion Reconstruction in the Wild](https://arxiv.org/abs/2611.30597)
-- 2026-11-22 — [Tacinf: A Unified Tactile Infrastructure for Robot Manipulation](https://arxiv.org/abs/2611.29240)
-- 2026-11-17 — [HandUMI: A Modular Hand-Worn Parallel-Jaw Interface for Robot-Free Bimanual Data Capture](https://arxiv.org/abs/2611.22146)
 
 ### Human / Egocentric
 
-- 2026-12-04 — [Tracking-by-text: Supplementing Appearance-based Object Trackers with Textual Memory](https://arxiv.org/abs/2612.07918)
-- 2026-12-04 — [MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control](https://arxiv.org/abs/2612.07741)
-- 2026-12-04 — [EgoNavFlow: Generative Egocentric Forecasting for Indoor Wayfinding](https://arxiv.org/abs/2612.07645)
-- 2026-12-04 — [BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance](https://arxiv.org/abs/2612.07612)
-- 2026-12-04 — [MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction](https://arxiv.org/abs/2612.07365)
-- 2026-12-04 — [STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning](https://arxiv.org/abs/2612.07222)
-- 2026-12-04 — [Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour](https://arxiv.org/abs/2612.07133)
-- 2026-12-04 — [T4D: Comprehending the Dynamic World with MLLMs](https://arxiv.org/abs/2612.07012)
-- 2026-12-04 — [AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments](https://arxiv.org/abs/2612.06980)
-- 2026-12-04 — [CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation](https://arxiv.org/abs/2612.06923)
+- 2026-12-07 — [ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model](https://arxiv.org/abs/2612.11705)
+- 2026-12-07 — [EgoIDK: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos](https://arxiv.org/abs/2612.11598)
+- 2026-12-07 — [GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation](https://arxiv.org/abs/2612.11564)
+- 2026-12-07 — [HOI-GPT: Agentic 4D Hand-Object Reconstruction](https://arxiv.org/abs/2612.11062)
+- 2026-12-07 — [OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination](https://arxiv.org/abs/2612.10940)
+- 2026-12-07 — [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](https://arxiv.org/abs/2612.10741)
+- 2026-12-07 — [EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.10702)
+- 2026-12-07 — [MemWin: Training-Free Online Inference for Feed-Forward 4D Models on Long Videos, and What Benchmarks Miss](https://arxiv.org/abs/2612.10626)
+- 2026-12-07 — [RoboDeliberator: Benchmarking Agentic Cognitive Capabilities in Interactive Embodied Tasks](https://arxiv.org/abs/2612.10561)
+- 2026-12-07 — [Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove](https://arxiv.org/abs/2612.10550)
 
 ### Simulation
 
-- 2026-12-04 — [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](https://arxiv.org/abs/2612.07980)
-- 2026-12-04 — [AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models](https://arxiv.org/abs/2612.07450)
-- 2026-12-04 — [Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour](https://arxiv.org/abs/2612.07133)
-- 2026-12-04 — [BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies](https://arxiv.org/abs/2612.07080)
-- 2026-12-04 — [EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model](https://arxiv.org/abs/2612.07016)
-- 2026-12-04 — [AnyAmber++: Diffusion Filtering with Recurrent Conditioning for Versatile Anonymous Bearing and Range based Localization](https://arxiv.org/abs/2612.06974)
-- 2026-12-04 — [SHARP: Surgical Hybrid Asymmetric Residual Policy with Visuomotor Reinforcement Learning](https://arxiv.org/abs/2612.06973)
-- 2026-12-03 — [Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints](https://arxiv.org/abs/2612.06487)
-- 2026-12-03 — [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](https://arxiv.org/abs/2612.06297)
-- 2026-12-03 — [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)
+- 2026-12-07 — [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://arxiv.org/abs/2612.11498)
+- 2026-12-07 — [Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal](https://arxiv.org/abs/2612.11355)
+- 2026-12-07 — [ActionTTT: Geometry-Grounded Test-Time Training for Driving Action Models](https://arxiv.org/abs/2612.11112)
+- 2026-12-07 — [OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination](https://arxiv.org/abs/2612.10940)
+- 2026-12-07 — [AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation](https://arxiv.org/abs/2612.10836)
+- 2026-12-07 — [ROLLER: Unlocking 3D SLAM for Underwater Robots with a Rotating Forward Looking Sonar](https://arxiv.org/abs/2612.10819)
+- 2026-12-07 — [How Smooth Can Real-Time Action Chunking Be? Success--Smoothness Trade-offs of Inference-Time Guidance](https://arxiv.org/abs/2612.10747)
+- 2026-12-07 — [EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.10702)
+- 2026-12-07 — [Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation](https://arxiv.org/abs/2612.10615)
+- 2026-12-07 — [LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559)
 
 ## Method
 

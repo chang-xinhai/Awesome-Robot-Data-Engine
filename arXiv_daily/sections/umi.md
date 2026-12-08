@@ -4,12 +4,14 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-08 · **Papers:** 121 · **Unique arXiv IDs:** 121
+**Coverage:** 2025-01-01 to 2026-12-08 · **Papers:** 123 · **Unique arXiv IDs:** 123
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-07 | [ActionCap: Robot Action Logs as Free Supervision for Motion Captioning](https://arxiv.org/abs/2612.10647) | Ruozhen He, Qihua Dong, Nisarg A. Shah, et al. | cs.CV, cs.AI, cs.CL | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.10647) / [pdf](https://arxiv.org/pdf/2612.10647) |
+| 2026-12-05 | [Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller](https://arxiv.org/abs/2612.09232) | Juhyun Jung, Hao Li, Max Du, et al. | cs.RO | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.09232) / [pdf](https://arxiv.org/pdf/2612.09232) |
 | 2026-12-03 | [Isaac 0.5: Percepts Scale Control](https://arxiv.org/abs/2612.07098) | Perceptron Team | cs.CV | Universal Manipulation Interface, Handheld Gripper | [abs](https://arxiv.org/abs/2612.07098) / [pdf](https://arxiv.org/pdf/2612.07098) |
 | 2026-12-01 | [EXOperation: Teaching a Dexterous Robot Hand from Within](https://arxiv.org/abs/2612.02910) | Hughson Wong, Hongyi Fan, Yue Yang, et al. | cs.RO | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.02910) / [pdf](https://arxiv.org/pdf/2612.02910) |
 
