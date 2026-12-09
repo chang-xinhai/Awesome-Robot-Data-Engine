@@ -4,12 +4,13 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-09 · **Papers:** 123 · **Unique arXiv IDs:** 123
+**Coverage:** 2025-01-01 to 2026-12-09 · **Papers:** 124 · **Unique arXiv IDs:** 124
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-08 | [A Portable Data Collection System with Human Gaze toward Coarse-to-Fine Imitation Learning](https://arxiv.org/abs/2612.12717) | Joonwoo Hur, Linan Deng, Jiung Yang, et al. | cs.RO | Handheld Gripper | [abs](https://arxiv.org/abs/2612.12717) / [pdf](https://arxiv.org/pdf/2612.12717) |
 | 2026-12-07 | [ActionCap: Robot Action Logs as Free Supervision for Motion Captioning](https://arxiv.org/abs/2612.10647) | Ruozhen He, Qihua Dong, Nisarg A. Shah, et al. | cs.CV, cs.AI, cs.CL | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.10647) / [pdf](https://arxiv.org/pdf/2612.10647) |
 | 2026-12-05 | [Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller](https://arxiv.org/abs/2612.09232) | Juhyun Jung, Hao Li, Max Du, et al. | cs.RO | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.09232) / [pdf](https://arxiv.org/pdf/2612.09232) |
 | 2026-12-03 | [Isaac 0.5: Percepts Scale Control](https://arxiv.org/abs/2612.07098) | Perceptron Team | cs.CV | Universal Manipulation Interface, Handheld Gripper | [abs](https://arxiv.org/abs/2612.07098) / [pdf](https://arxiv.org/pdf/2612.07098) |
