@@ -4,12 +4,23 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-10 · **Papers:** 3426 · **Unique arXiv IDs:** 3426
+**Coverage:** 2025-01-01 to 2026-12-10 · **Papers:** 3437 · **Unique arXiv IDs:** 3437
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-09 | [RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring](https://arxiv.org/abs/2612.15479) | Pang-Chi Lo, Kashu Yamazaki, Yash Jangir, et al. | cs.RO | Simulation Data, Digital Twin / Real-to-Sim | [abs](https://arxiv.org/abs/2612.15479) / [pdf](https://arxiv.org/pdf/2612.15479) |
+| 2026-12-09 | [WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](https://arxiv.org/abs/2612.15307) | Jianjie Fang, Xin Zhang, Peizhi Tang, et al. | cs.AI | Simulation Data | [abs](https://arxiv.org/abs/2612.15307) / [pdf](https://arxiv.org/pdf/2612.15307) |
+| 2026-12-09 | [Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data](https://arxiv.org/abs/2612.15177) | Xiaoquan Sun, Dongchen Zheng, Junyang Zheng, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.15177) / [pdf](https://arxiv.org/pdf/2612.15177) |
+| 2026-12-09 | [FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models](https://arxiv.org/abs/2612.14847) | Andrey Moskalenko, Nazarii Karpov, Roman Tarasov, et al. | cs.RO, cs.CV | Simulation Data | [abs](https://arxiv.org/abs/2612.14847) / [pdf](https://arxiv.org/pdf/2612.14847) |
+| 2026-12-09 | [Expert-Inversion Priors: Where Frozen Flow-Matching Policies Should Begin](https://arxiv.org/abs/2612.14764) | Haorun Jia, Yiming Feng, Yuhang Su, et al. | cs.RO, cs.LG | Simulation Data | [abs](https://arxiv.org/abs/2612.14764) / [pdf](https://arxiv.org/pdf/2612.14764) |
+| 2026-12-09 | [Principal Policy Refinement](https://arxiv.org/abs/2612.14365) | Inkyu Jang, Ian Chuang, Gechen Qu, et al. | cs.RO, eess.SY, math.OC | Simulation Data | [abs](https://arxiv.org/abs/2612.14365) / [pdf](https://arxiv.org/pdf/2612.14365) |
+| 2026-12-09 | [Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2612.14359) | Sehyeok Kang, Se-Young Yun | cs.LG, cs.MA, cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.14359) / [pdf](https://arxiv.org/pdf/2612.14359) |
+| 2026-12-09 | [SLA-TriMix: A RoboSynChallenge Technical Report](https://arxiv.org/abs/2612.14281) | Yinuo Ge, Yifan Liu, Wei Shan, et al. | cs.RO | Simulation Data, Sim-to-Real, Synthetic Data, Domain Randomization, Trajectory Generation | [abs](https://arxiv.org/abs/2612.14281) / [pdf](https://arxiv.org/pdf/2612.14281) |
+| 2026-12-08 | [RobotDLSS: Sim-to-Real Rendering from Reference Images](https://arxiv.org/abs/2612.14021) | Xinyu Zhang, Tobias Jülg, Naman Shah, et al. | cs.RO, cs.AI, cs.CV | Simulation Data, Sim-to-Real | [abs](https://arxiv.org/abs/2612.14021) / [pdf](https://arxiv.org/pdf/2612.14021) |
+| 2026-12-08 | [CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs](https://arxiv.org/abs/2612.13899) | Zijian Zhang, Zhen Zeng, Zhongshu Gu, et al. | cs.RO, cs.AI, cs.CR | Simulation Data | [abs](https://arxiv.org/abs/2612.13899) / [pdf](https://arxiv.org/pdf/2612.13899) |
+| 2026-12-08 | [Dynamism of a Trajectory: Encoding Coarse Intent into the Source of Flow-Matching Policies](https://arxiv.org/abs/2612.13884) | Denis Liu, Johnathan Tucker, Hang Liu, et al. | cs.RO, cs.AI, cs.LG | Simulation Data | [abs](https://arxiv.org/abs/2612.13884) / [pdf](https://arxiv.org/pdf/2612.13884) |
 | 2026-12-08 | [CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation](https://arxiv.org/abs/2612.13474) | Hangtian Hu, Zhekai Wang, Hongcheng Wang, et al. | cs.RO | Digital Twin / Real-to-Sim | [abs](https://arxiv.org/abs/2612.13474) / [pdf](https://arxiv.org/pdf/2612.13474) |
 | 2026-12-08 | [WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos](https://arxiv.org/abs/2612.13359) | Hok Wai Tsui, Yinhuai Wang, Ping Tan | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.13359) / [pdf](https://arxiv.org/pdf/2612.13359) |
 | 2026-12-08 | [Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193) | Yunze Liu, Jing Wang, Jin Cao, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.13193) / [pdf](https://arxiv.org/pdf/2612.13193) |

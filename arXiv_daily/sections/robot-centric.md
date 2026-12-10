@@ -4,12 +4,26 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-10 · **Papers:** 2985 · **Unique arXiv IDs:** 2985
+**Coverage:** 2025-01-01 to 2026-12-10 · **Papers:** 2999 · **Unique arXiv IDs:** 2999
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-09 | [RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring](https://arxiv.org/abs/2612.15479) | Pang-Chi Lo, Kashu Yamazaki, Yash Jangir, et al. | cs.RO | Robot Dataset | [abs](https://arxiv.org/abs/2612.15479) / [pdf](https://arxiv.org/pdf/2612.15479) |
+| 2026-12-09 | [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352) | Jiaji Deng, Hao Chen, Yue Wu, et al. | cs.RO, cs.AI | Autonomous Collection | [abs](https://arxiv.org/abs/2612.15352) / [pdf](https://arxiv.org/pdf/2612.15352) |
+| 2026-12-09 | [Steer-S1: Scaling World-Action Models via Steerability Pretraining](https://arxiv.org/abs/2612.15277) | Hanyang Yu, Haitao Lin, Qijin She, et al. | cs.RO, cs.CV | Robot Dataset | [abs](https://arxiv.org/abs/2612.15277) / [pdf](https://arxiv.org/pdf/2612.15277) |
+| 2026-12-09 | [DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding](https://arxiv.org/abs/2612.15199) | Zheng Cao, Yuncong Yang, Jiaben Chen, et al. | cs.RO, cs.CV | Robot Dataset | [abs](https://arxiv.org/abs/2612.15199) / [pdf](https://arxiv.org/pdf/2612.15199) |
+| 2026-12-09 | [Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data](https://arxiv.org/abs/2612.15177) | Xiaoquan Sun, Dongchen Zheng, Junyang Zheng, et al. | cs.RO | Robot Dataset, Robot Data Processing | [abs](https://arxiv.org/abs/2612.15177) / [pdf](https://arxiv.org/pdf/2612.15177) |
+| 2026-12-09 | [Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models](https://arxiv.org/abs/2612.15069) | Kaiwen Song, Tenghui Wang, Kerui Ren, et al. | cs.RO | Robot Dataset | [abs](https://arxiv.org/abs/2612.15069) / [pdf](https://arxiv.org/pdf/2612.15069) |
+| 2026-12-09 | [DexCoRe: Hand-Only Dexterous Retargeting from Offline Hand--Object Interactions](https://arxiv.org/abs/2612.14623) | Kai Miao, Jiayun Li, Bihui Yin, et al. | cs.RO | Teleoperation | [abs](https://arxiv.org/abs/2612.14623) / [pdf](https://arxiv.org/pdf/2612.14623) |
+| 2026-12-09 | [Dynamics-Supervised Continuous Action Learning](https://arxiv.org/abs/2612.14443) | Qishen Wang, Jisong Cai, Yitian Liu, et al. | cs.RO, cs.AI | Robot Data Processing | [abs](https://arxiv.org/abs/2612.14443) / [pdf](https://arxiv.org/pdf/2612.14443) |
+| 2026-12-09 | [Large Language Models Can Edit Robot Policies in Weight Space](https://arxiv.org/abs/2612.14417) | Sungmin Cho, Jangwon Kim, Soohee Han | cs.RO, cs.AI | Human Intervention | [abs](https://arxiv.org/abs/2612.14417) / [pdf](https://arxiv.org/pdf/2612.14417) |
+| 2026-12-09 | [Dataset as Policy: Generalizing Dexterity through Agentic Composition](https://arxiv.org/abs/2612.14378) | Jingliang Li, Daoyuan Zhu, Jindou Jia, et al. | cs.RO, cs.AI, cs.LG | Teleoperation, Robot Dataset | [abs](https://arxiv.org/abs/2612.14378) / [pdf](https://arxiv.org/pdf/2612.14378) |
+| 2026-12-09 | [Principal Policy Refinement](https://arxiv.org/abs/2612.14365) | Inkyu Jang, Ian Chuang, Gechen Qu, et al. | cs.RO, eess.SY, math.OC | Robot Data Processing | [abs](https://arxiv.org/abs/2612.14365) / [pdf](https://arxiv.org/pdf/2612.14365) |
+| 2026-12-09 | [The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real](https://arxiv.org/abs/2612.14294) | Sookwan Han, Junsu Kim, Sihun Lim, et al. | cs.RO | Teleoperation | [abs](https://arxiv.org/abs/2612.14294) / [pdf](https://arxiv.org/pdf/2612.14294) |
+| 2026-12-09 | [SLA-TriMix: A RoboSynChallenge Technical Report](https://arxiv.org/abs/2612.14281) | Yinuo Ge, Yifan Liu, Wei Shan, et al. | cs.RO | Robot Dataset, Scalable Demonstrations | [abs](https://arxiv.org/abs/2612.14281) / [pdf](https://arxiv.org/pdf/2612.14281) |
+| 2026-12-08 | [Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies](https://arxiv.org/abs/2612.13867) | William Thibault, William Melek, Katja Mombaur | cs.RO | Human Intervention | [abs](https://arxiv.org/abs/2612.13867) / [pdf](https://arxiv.org/pdf/2612.13867) |
 | 2026-12-08 | [VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models](https://arxiv.org/abs/2612.13611) | Zijing Hu, Fengda Zhang, Kesen Zhao, et al. | cs.RO, cs.CV | Robot Dataset, Robot Data Processing | [abs](https://arxiv.org/abs/2612.13611) / [pdf](https://arxiv.org/pdf/2612.13611) |
 | 2026-12-08 | [CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation](https://arxiv.org/abs/2612.13474) | Hangtian Hu, Zhekai Wang, Hongcheng Wang, et al. | cs.RO | Human Intervention, Autonomous Collection | [abs](https://arxiv.org/abs/2612.13474) / [pdf](https://arxiv.org/pdf/2612.13474) |
 | 2026-12-08 | [Beyond the Executed Prefix: Risk-Aware Full-Chunk Optimization for Robotic Manipulation](https://arxiv.org/abs/2612.13380) | Junjie Ding, Zeyi Liu, Songqiao Hu, et al. | cs.RO, eess.SY | Robot Dataset | [abs](https://arxiv.org/abs/2612.13380) / [pdf](https://arxiv.org/pdf/2612.13380) |
