@@ -4,12 +4,21 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 2828 · **Unique arXiv IDs:** 2828
+**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 2837 · **Unique arXiv IDs:** 2837
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-10 | [CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids](https://arxiv.org/abs/2612.17317) | Gaoxiang Zhao, Geng Chen, Lingjie Liu | cs.RO | Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.17317) / [pdf](https://arxiv.org/pdf/2612.17317) |
+| 2026-12-10 | [Diagnose Before You Distill: Few-Step World-Action Models Without Training](https://arxiv.org/abs/2612.17052) | Zihan Su | cs.RO, cs.LG | Human Video | [abs](https://arxiv.org/abs/2612.17052) / [pdf](https://arxiv.org/pdf/2612.17052) |
+| 2026-12-10 | [MIRACLE: A Benchmark for Robot Imitation from Actionless Demonstrations under Embodiment Shift](https://arxiv.org/abs/2612.16936) | Ali Younes, Vignesh Prasad, Davide Tateo, et al. | cs.RO | Imitation from Observation | [abs](https://arxiv.org/abs/2612.16936) / [pdf](https://arxiv.org/pdf/2612.16936) |
+| 2026-12-10 | [Casual Exo2Ego: From Third-Person Recordings to First-Person Videos](https://arxiv.org/abs/2612.16424) | Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, et al. | cs.CV | Egocentric, First-Person | [abs](https://arxiv.org/abs/2612.16424) / [pdf](https://arxiv.org/pdf/2612.16424) |
+| 2026-12-10 | [Learning Latent Skills for Hierarchical World Models](https://arxiv.org/abs/2612.16244) | Muyang Lyu, Tianqiu Zhang, Fang Fang, et al. | cs.CV, cs.AI, cs.RO | Human-to-Robot | [abs](https://arxiv.org/abs/2612.16244) / [pdf](https://arxiv.org/pdf/2612.16244) |
+| 2026-12-09 | [Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation](https://arxiv.org/abs/2612.15907) | Miguel Gil-Castilla, Mrunal Sarvaiya, Guillermo Heredia, et al. | cs.RO | Egocentric | [abs](https://arxiv.org/abs/2612.15907) / [pdf](https://arxiv.org/pdf/2612.15907) |
+| 2026-12-09 | [Human Demonstrations and RL Data Yield Different Chunking Effectiveness: Activity Sparsity as a Key Indicato](https://arxiv.org/abs/2612.15903) | Minzhe Guo, Yubei Chen, Junshan Zhang | cs.RO | Human Demonstration | [abs](https://arxiv.org/abs/2612.15903) / [pdf](https://arxiv.org/pdf/2612.15903) |
+| 2026-12-09 | [EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation](https://arxiv.org/abs/2612.15791) | Bikram Boote, Ozgur Kara, Junho Kim, et al. | cs.CV | Egocentric, Hand-Object Interaction | [abs](https://arxiv.org/abs/2612.15791) / [pdf](https://arxiv.org/pdf/2612.15791) |
+| 2026-12-09 | [FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](https://arxiv.org/abs/2612.15683) | Daniel Zou, Shalin Jain, Xianghui Xie, et al. | cs.CV, cs.AI, cs.GR | Hand-Object Interaction | [abs](https://arxiv.org/abs/2612.15683) / [pdf](https://arxiv.org/pdf/2612.15683) |
 | 2026-12-09 | [Motion Tubes: Spatiotemporal Control for Steering Speech-driven Human Video](https://arxiv.org/abs/2612.15258) | Yifang Pan, Rishabh Dabral, Karan Singh, et al. | cs.CV | Human Video | [abs](https://arxiv.org/abs/2612.15258) / [pdf](https://arxiv.org/pdf/2612.15258) |
 | 2026-12-09 | [A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models](https://arxiv.org/abs/2612.15254) | Bingxi Liu, Hao Chen, Xuanyi Li, et al. | cs.RO, cs.AI, cs.CV | Egocentric, Human Video | [abs](https://arxiv.org/abs/2612.15254) / [pdf](https://arxiv.org/pdf/2612.15254) |
 | 2026-12-09 | [Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data](https://arxiv.org/abs/2612.15177) | Xiaoquan Sun, Dongchen Zheng, Junyang Zheng, et al. | cs.RO | Egocentric | [abs](https://arxiv.org/abs/2612.15177) / [pdf](https://arxiv.org/pdf/2612.15177) |

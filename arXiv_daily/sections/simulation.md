@@ -4,12 +4,24 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 3437 · **Unique arXiv IDs:** 3437
+**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 3449 · **Unique arXiv IDs:** 3449
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-10 | [PhysHow: Grounding Procedural Knowledge into Physical Experience](https://arxiv.org/abs/2612.17324) | Jieneng Chen, Ruihong Shen, Chengxin Qian, et al. | cs.RO, cs.AI | Simulation Data | [abs](https://arxiv.org/abs/2612.17324) / [pdf](https://arxiv.org/pdf/2612.17324) |
+| 2026-12-10 | [FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong](https://arxiv.org/abs/2612.17272) | Apurba Bose, Soovadeep Bakshi, Jiachen Li, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.17272) / [pdf](https://arxiv.org/pdf/2612.17272) |
+| 2026-12-10 | [L2M-RC: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning](https://arxiv.org/abs/2612.17077) | Musabbir Al Momit, Sajan Bhujel, Alex Lowenstein, et al. | cs.RO | Domain Randomization | [abs](https://arxiv.org/abs/2612.17077) / [pdf](https://arxiv.org/pdf/2612.17077) |
+| 2026-12-10 | [From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](https://arxiv.org/abs/2612.17072) | Peiyan Li, Tianyi Xia, Yunfan Lou, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.17072) / [pdf](https://arxiv.org/pdf/2612.17072) |
+| 2026-12-10 | [Simulator-Based Machine Learning for Picking Up and Manipulating Tangled Wires](https://arxiv.org/abs/2612.16904) | Masataka Goto, Thanisorn Oon pitipongsa, Nima Asgharbeygi, et al. | cs.RO, cs.CV | Simulation Data | [abs](https://arxiv.org/abs/2612.16904) / [pdf](https://arxiv.org/pdf/2612.16904) |
+| 2026-12-10 | [CDO: Conditioning Deformation Operators for Adaptive Multi-Task Trajectory Generation](https://arxiv.org/abs/2612.16581) | Yubo Dong, Ziqin Xiong, Jianan Li, et al. | cs.RO, cs.LG | Trajectory Generation | [abs](https://arxiv.org/abs/2612.16581) / [pdf](https://arxiv.org/pdf/2612.16581) |
+| 2026-12-10 | [REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation](https://arxiv.org/abs/2612.16579) | Wolin Liang, Yirui Yuan, Chenxu Zhang, et al. | cs.RO, cs.AI, cs.CV | Simulation Data | [abs](https://arxiv.org/abs/2612.16579) / [pdf](https://arxiv.org/pdf/2612.16579) |
+| 2026-12-10 | [AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning](https://arxiv.org/abs/2612.16464) | Zhifei Teng, Bo Feng, Zong Chen, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.16464) / [pdf](https://arxiv.org/pdf/2612.16464) |
+| 2026-12-10 | [Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control](https://arxiv.org/abs/2612.16461) | Yeonseok Lee | cs.RO, cs.AI, cs.LO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.16461) / [pdf](https://arxiv.org/pdf/2612.16461) |
+| 2026-12-10 | [Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent](https://arxiv.org/abs/2612.16356) | Dijia Zhan, Zhuo Li, Songhua Yang, et al. | cs.RO | Trajectory Generation | [abs](https://arxiv.org/abs/2612.16356) / [pdf](https://arxiv.org/pdf/2612.16356) |
+| 2026-12-10 | [Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video](https://arxiv.org/abs/2612.16265) | Maxim Mednikov, Oren Gal | cs.RO, cs.AI, eess.SY | Simulation Data | [abs](https://arxiv.org/abs/2612.16265) / [pdf](https://arxiv.org/pdf/2612.16265) |
+| 2026-12-09 | [Analytic policy gradients for contact-rich loco-manipulation in soft robots](https://arxiv.org/abs/2612.15864) | Luke Strgar, Sam Kriegman | cs.RO, cs.LG | Simulation Data | [abs](https://arxiv.org/abs/2612.15864) / [pdf](https://arxiv.org/pdf/2612.15864) |
 | 2026-12-09 | [RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring](https://arxiv.org/abs/2612.15479) | Pang-Chi Lo, Kashu Yamazaki, Yash Jangir, et al. | cs.RO | Simulation Data, Digital Twin / Real-to-Sim | [abs](https://arxiv.org/abs/2612.15479) / [pdf](https://arxiv.org/pdf/2612.15479) |
 | 2026-12-09 | [WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](https://arxiv.org/abs/2612.15307) | Jianjie Fang, Xin Zhang, Peizhi Tang, et al. | cs.AI | Simulation Data | [abs](https://arxiv.org/abs/2612.15307) / [pdf](https://arxiv.org/pdf/2612.15307) |
 | 2026-12-09 | [Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data](https://arxiv.org/abs/2612.15177) | Xiaoquan Sun, Dongchen Zheng, Junyang Zheng, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.15177) / [pdf](https://arxiv.org/pdf/2612.15177) |

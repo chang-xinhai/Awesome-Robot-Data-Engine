@@ -4,12 +4,25 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 2999 · **Unique arXiv IDs:** 2999
+**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 3012 · **Unique arXiv IDs:** 3012
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-10 | [Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations](https://arxiv.org/abs/2612.17334) | Elvis Hsieh, Wen-Han Hsieh, Zu Wang, et al. | cs.RO | Teleoperation, Robot Dataset, Data Collection | [abs](https://arxiv.org/abs/2612.17334) / [pdf](https://arxiv.org/pdf/2612.17334) |
+| 2026-12-10 | [PhysHow: Grounding Procedural Knowledge into Physical Experience](https://arxiv.org/abs/2612.17324) | Jieneng Chen, Ruihong Shen, Chengxin Qian, et al. | cs.RO, cs.AI | Teleoperation | [abs](https://arxiv.org/abs/2612.17324) / [pdf](https://arxiv.org/pdf/2612.17324) |
+| 2026-12-10 | [FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong](https://arxiv.org/abs/2612.17272) | Apurba Bose, Soovadeep Bakshi, Jiachen Li, et al. | cs.RO | Robot Data Processing | [abs](https://arxiv.org/abs/2612.17272) / [pdf](https://arxiv.org/pdf/2612.17272) |
+| 2026-12-10 | [TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events](https://arxiv.org/abs/2612.17163) | Zijian Wu, Mazeyu Ji, Yuelei Li, et al. | cs.RO, cs.CV | Robot Data Processing | [abs](https://arxiv.org/abs/2612.17163) / [pdf](https://arxiv.org/pdf/2612.17163) |
+| 2026-12-10 | [MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](https://arxiv.org/abs/2612.16918) | Weiyu Zhao, Haozhe Xie, Shuo Yang, et al. | cs.CV, cs.RO | Teleoperation, Robot Dataset | [abs](https://arxiv.org/abs/2612.16918) / [pdf](https://arxiv.org/pdf/2612.16918) |
+| 2026-12-10 | [LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints](https://arxiv.org/abs/2612.16642) | Meilin Suo, Jun Xie, Junliang Zhang, et al. | cs.RO | Autonomous Collection | [abs](https://arxiv.org/abs/2612.16642) / [pdf](https://arxiv.org/pdf/2612.16642) |
+| 2026-12-10 | [PhAIL: Real-Robot Policy Benchmarking from First Principles](https://arxiv.org/abs/2612.16633) | Sergey Arkhangelskiy, Dmitry Matov, Vladimir Yakunin, et al. | cs.RO, cs.AI, cs.LG | Teleoperation | [abs](https://arxiv.org/abs/2612.16633) / [pdf](https://arxiv.org/pdf/2612.16633) |
+| 2026-12-10 | [AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning](https://arxiv.org/abs/2612.16464) | Zhifei Teng, Bo Feng, Zong Chen, et al. | cs.RO | Data Collection | [abs](https://arxiv.org/abs/2612.16464) / [pdf](https://arxiv.org/pdf/2612.16464) |
+| 2026-12-10 | [Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation](https://arxiv.org/abs/2612.16207) | Tongye Xu, Yumeng Liu, Yijun Fan, et al. | cs.RO, cs.LG | Teleoperation, Human Intervention, Autonomous Collection | [abs](https://arxiv.org/abs/2612.16207) / [pdf](https://arxiv.org/pdf/2612.16207) |
+| 2026-12-10 | [Live Imitation: Robot Learning in Minutes](https://arxiv.org/abs/2612.16126) | Aneesh Muppidi, Lars Ankile, John Hua Yao, et al. | cs.RO | Data Collection, Human Intervention | [abs](https://arxiv.org/abs/2612.16126) / [pdf](https://arxiv.org/pdf/2612.16126) |
+| 2026-12-10 | [Hold with a Plate, Act with Two Digits: An Asymmetric Hand for Supported Dexterity](https://arxiv.org/abs/2612.16065) | Yirui Yuan, Chenxu Zhang, Wolin Liang, et al. | cs.RO, cs.AI, cs.AR | Teleoperation | [abs](https://arxiv.org/abs/2612.16065) / [pdf](https://arxiv.org/pdf/2612.16065) |
+| 2026-12-10 | [When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance](https://arxiv.org/abs/2612.16040) | Hong Li, Yue Xu, Yankang Dong, et al. | cs.RO | Teleoperation, Robot Data Processing | [abs](https://arxiv.org/abs/2612.16040) / [pdf](https://arxiv.org/pdf/2612.16040) |
+| 2026-12-09 | [FoosBench: A Real-Robot Adversarial Benchmark](https://arxiv.org/abs/2612.15836) | Adidev Jhunjhunwala, Lorenzo De Sanctis, Richard D. Milvenan, et al. | cs.RO | Human Intervention | [abs](https://arxiv.org/abs/2612.15836) / [pdf](https://arxiv.org/pdf/2612.15836) |
 | 2026-12-09 | [RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring](https://arxiv.org/abs/2612.15479) | Pang-Chi Lo, Kashu Yamazaki, Yash Jangir, et al. | cs.RO | Robot Dataset | [abs](https://arxiv.org/abs/2612.15479) / [pdf](https://arxiv.org/pdf/2612.15479) |
 | 2026-12-09 | [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352) | Jiaji Deng, Hao Chen, Yue Wu, et al. | cs.RO, cs.AI | Autonomous Collection | [abs](https://arxiv.org/abs/2612.15352) / [pdf](https://arxiv.org/pdf/2612.15352) |
 | 2026-12-09 | [Steer-S1: Scaling World-Action Models via Steerability Pretraining](https://arxiv.org/abs/2612.15277) | Hanyang Yu, Haitao Lin, Qijin She, et al. | cs.RO, cs.CV | Robot Dataset | [abs](https://arxiv.org/abs/2612.15277) / [pdf](https://arxiv.org/pdf/2612.15277) |
