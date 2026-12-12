@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 3449 · **Unique arXiv IDs:** 3449
+**Coverage:** 2025-01-01 to 2026-12-12 · **Papers:** 3449 · **Unique arXiv IDs:** 3449
 
 ## 2026-12
 
@@ -78,7 +78,7 @@
 | 2026-12-05 | [Beyond Decodability: Understanding LLM-Generated Affective Touch for Human-Robot Interaction](https://arxiv.org/abs/2612.09193) | Qiaoqiao Ren, Yuanbo Hou, Chuang Yu, et al. | cs.RO | Synthetic Sensor | [abs](https://arxiv.org/abs/2612.09193) / [pdf](https://arxiv.org/pdf/2612.09193) |
 | 2026-12-05 | [From Foresight to Insight: Grounding Robotic Manipulation in Physical Dynamics](https://arxiv.org/abs/2612.09072) | Zican Hu, Jinmei Liu, Xuyang Hu, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.09072) / [pdf](https://arxiv.org/pdf/2612.09072) |
 | 2026-12-05 | [Ensemble World Models for Multi-Agent Reinforcement Learning in Cooperative Robotics](https://arxiv.org/abs/2612.09071) | Mubai Ding, Yisen Li, Nuo Lei, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.09071) / [pdf](https://arxiv.org/pdf/2612.09071) |
-| 2026-12-05 | [PhysBridge: Learning Humanoid Skill Transitions to Target Motion States](https://arxiv.org/abs/2612.09024) | Jeong tae Lee, Seokju Lee, Jeonghyeok Lim, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.09024) / [pdf](https://arxiv.org/pdf/2612.09024) |
+| 2026-12-05 | [PhysBridge: Learning Humanoid Skill Transitions to Target Motion States](https://arxiv.org/abs/2612.09024) | Jeongtae Lee, Seokju Lee, Jeonghyeok Lim, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.09024) / [pdf](https://arxiv.org/pdf/2612.09024) |
 | 2026-12-05 | [Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports](https://arxiv.org/abs/2612.08939) | Kaiyan Zhang, Yumin Guo, Jinrui Han, et al. | cs.RO, cs.CV | Simulation Data | [abs](https://arxiv.org/abs/2612.08939) / [pdf](https://arxiv.org/pdf/2612.08939) |
 | 2026-12-05 | [EgoLayout: Towards a Structured Human-Understandable Scene Representation from Egocentric Views](https://arxiv.org/abs/2612.08858) | Yue Wang, Yu Zhao, Meishan Zhang, et al. | cs.CV | Task / Scene Generation | [abs](https://arxiv.org/abs/2612.08858) / [pdf](https://arxiv.org/pdf/2612.08858) |
 | 2026-12-05 | [Co-Retargeting Body and Motion for Modular Robots from Cross-Morphology Demonstrations](https://arxiv.org/abs/2612.08684) | Chongxi Meng, Da Zhao, Liang Shan, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.08684) / [pdf](https://arxiv.org/pdf/2612.08684) |
