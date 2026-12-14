@@ -4,12 +4,24 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-14 · **Papers:** 2837 · **Unique arXiv IDs:** 2837
+**Coverage:** 2025-01-01 to 2026-12-14 · **Papers:** 2849 · **Unique arXiv IDs:** 2849
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-11 | [DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids](https://arxiv.org/abs/2612.18819) | Gilbert Tanner, Matthias Heyrman, Mayank Mittal, et al. | cs.RO, cs.CV | Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.18819) / [pdf](https://arxiv.org/pdf/2612.18819) |
+| 2026-12-11 | [Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting](https://arxiv.org/abs/2612.18778) | Nicholas Adrian, Charles Khazoom, Shubham Singh, et al. | cs.RO | Human Demonstration | [abs](https://arxiv.org/abs/2612.18778) / [pdf](https://arxiv.org/pdf/2612.18778) |
+| 2026-12-11 | [$Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration](https://arxiv.org/abs/2612.18396) | Sheng Yin, Rui Li, Jiabao Tang, et al. | cs.RO, cs.CV, cs.LG | Human Demonstration | [abs](https://arxiv.org/abs/2612.18396) / [pdf](https://arxiv.org/pdf/2612.18396) |
+| 2026-12-11 | [MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction](https://arxiv.org/abs/2612.18207) | Yifan Wu, Boran Wang, Zijing Yang, et al. | cs.CV, cs.RO | Egocentric, Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.18207) / [pdf](https://arxiv.org/pdf/2612.18207) |
+| 2026-12-11 | [EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation](https://arxiv.org/abs/2612.18100) | Zhiyi Jiang, Yang-Yang Li, Lin Wang, et al. | cs.CV, cs.RO | Egocentric | [abs](https://arxiv.org/abs/2612.18100) / [pdf](https://arxiv.org/pdf/2612.18100) |
+| 2026-12-11 | [DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training](https://arxiv.org/abs/2612.18062) | Fuqiang Zhao, Wenjun Zhu, Qian Liu | cs.RO | Human Demonstration, Human-to-Robot | [abs](https://arxiv.org/abs/2612.18062) / [pdf](https://arxiv.org/pdf/2612.18062) |
+| 2026-12-10 | [Locate, Then Orient: Factorized Supervision for Situated Pose Retrieval in 3D Scenes](https://arxiv.org/abs/2612.17775) | Cheoloh Park, Jongmin Lee | cs.CV, cs.AI | Egocentric | [abs](https://arxiv.org/abs/2612.17775) / [pdf](https://arxiv.org/pdf/2612.17775) |
+| 2026-12-10 | [Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2612.17761) | Milad Farjadnasab, Shahin Sirouspour | cs.RO, cs.MA | Egocentric | [abs](https://arxiv.org/abs/2612.17761) / [pdf](https://arxiv.org/pdf/2612.17761) |
+| 2026-12-10 | [LAXE: Learning a Unified Latent Action Space across Embodiments](https://arxiv.org/abs/2612.17745) | Xinxuan Lu, Zhe Wang, Shanlin Sun, et al. | cs.RO, cs.CV | Human Video | [abs](https://arxiv.org/abs/2612.17745) / [pdf](https://arxiv.org/pdf/2612.17745) |
+| 2026-12-10 | [Video-GRASP: Learning to Compose Evidence for Detailed Human Activity Understanding](https://arxiv.org/abs/2612.17699) | Arjun Somayazulu, Kristen Grauman | cs.CV | Hand-Object Interaction | [abs](https://arxiv.org/abs/2612.17699) / [pdf](https://arxiv.org/pdf/2612.17699) |
+| 2026-12-10 | [HArMo: Keypose-Guided Hand Articulated Motion Forecasting in Egocentric Views](https://arxiv.org/abs/2612.17691) | Ahmad Yehia, Kun Qian, Abduallah Mohamed, et al. | cs.CV, cs.RO | Egocentric | [abs](https://arxiv.org/abs/2612.17691) / [pdf](https://arxiv.org/pdf/2612.17691) |
+| 2026-12-10 | [EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work](https://arxiv.org/abs/2612.17667) | Jikai Wang, Tianrui Wang, Justin Yue, et al. | cs.CV, cs.RO | Egocentric, Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.17667) / [pdf](https://arxiv.org/pdf/2612.17667) |
 | 2026-12-10 | [CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids](https://arxiv.org/abs/2612.17317) | Gaoxiang Zhao, Geng Chen, Lingjie Liu | cs.RO | Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.17317) / [pdf](https://arxiv.org/pdf/2612.17317) |
 | 2026-12-10 | [Diagnose Before You Distill: Few-Step World-Action Models Without Training](https://arxiv.org/abs/2612.17052) | Zihan Su | cs.RO, cs.LG | Human Video | [abs](https://arxiv.org/abs/2612.17052) / [pdf](https://arxiv.org/pdf/2612.17052) |
 | 2026-12-10 | [MIRACLE: A Benchmark for Robot Imitation from Actionless Demonstrations under Embodiment Shift](https://arxiv.org/abs/2612.16936) | Ali Younes, Vignesh Prasad, Davide Tateo, et al. | cs.RO | Imitation from Observation | [abs](https://arxiv.org/abs/2612.16936) / [pdf](https://arxiv.org/pdf/2612.16936) |

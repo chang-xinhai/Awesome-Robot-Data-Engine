@@ -4,12 +4,14 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-14 · **Papers:** 125 · **Unique arXiv IDs:** 125
+**Coverage:** 2025-01-01 to 2026-12-14 · **Papers:** 127 · **Unique arXiv IDs:** 127
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-11 | [$Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration](https://arxiv.org/abs/2612.18396) | Sheng Yin, Rui Li, Jiabao Tang, et al. | cs.RO, cs.CV, cs.LG | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.18396) / [pdf](https://arxiv.org/pdf/2612.18396) |
+| 2026-12-11 | [Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer](https://arxiv.org/abs/2612.17795) | Jack Goler, Austin Patel, Chuer Pan, et al. | cs.RO | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.17795) / [pdf](https://arxiv.org/pdf/2612.17795) |
 | 2026-12-10 | [When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance](https://arxiv.org/abs/2612.16040) | Hong Li, Yue Xu, Yankang Dong, et al. | cs.RO | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.16040) / [pdf](https://arxiv.org/pdf/2612.16040) |
 | 2026-12-08 | [A Portable Data Collection System with Human Gaze toward Coarse-to-Fine Imitation Learning](https://arxiv.org/abs/2612.12717) | Joonwoo Hur, Linan Deng, Jiung Yang, et al. | cs.RO | Handheld Gripper | [abs](https://arxiv.org/abs/2612.12717) / [pdf](https://arxiv.org/pdf/2612.12717) |
 | 2026-12-07 | [ActionCap: Robot Action Logs as Free Supervision for Motion Captioning](https://arxiv.org/abs/2612.10647) | Ruozhen He, Qihua Dong, Nisarg A. Shah, et al. | cs.CV, cs.AI, cs.CL | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.10647) / [pdf](https://arxiv.org/pdf/2612.10647) |
