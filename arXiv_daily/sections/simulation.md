@@ -4,12 +4,24 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-17 · **Papers:** 3496 · **Unique arXiv IDs:** 3496
+**Coverage:** 2025-01-01 to 2026-12-17 · **Papers:** 3508 · **Unique arXiv IDs:** 3508
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-16 | [MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand](https://arxiv.org/abs/2612.26945) | Xiyue Dong, Ke Zhang, Jie Tan, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.26945) / [pdf](https://arxiv.org/pdf/2612.26945) |
+| 2026-12-16 | [CommunityWeaver: Hierarchical Generation of Connected Indoor-Outdoor Communities for Embodied AI](https://arxiv.org/abs/2612.26777) | Yiji Chen, Yuchen Xi, Youhan Xie, et al. | cs.CV, cs.RO | Simulation-Ready Asset | [abs](https://arxiv.org/abs/2612.26777) / [pdf](https://arxiv.org/pdf/2612.26777) |
+| 2026-12-16 | [Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments](https://arxiv.org/abs/2612.26639) | Jianfei Guo, Yufeng Jin, Weiran Liao, et al. | cs.RO, cs.AI | Digital Twin / Real-to-Sim | [abs](https://arxiv.org/abs/2612.26639) / [pdf](https://arxiv.org/pdf/2612.26639) |
+| 2026-12-16 | [BlueprintAgent v2: Relation-Level Agent Control for Constructing Structural Digital Assets from Technical Drawings](https://arxiv.org/abs/2612.26617) | Zhouyuan Xu, Chen Yang, Haoyang Zhao, et al. | cs.AI | Digital Twin / Real-to-Sim | [abs](https://arxiv.org/abs/2612.26617) / [pdf](https://arxiv.org/pdf/2612.26617) |
+| 2026-12-16 | [Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning](https://arxiv.org/abs/2612.26579) | Andrei-Carlo Papuc, Diego Martinez-Baselga, Javier Alonso-Mora | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.26579) / [pdf](https://arxiv.org/pdf/2612.26579) |
+| 2026-12-16 | [Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114) | Jin Cao, Wenkun He, Shixun Huang, et al. | cs.RO, cs.CV | Sim-to-Real, Digital Twin / Real-to-Sim | [abs](https://arxiv.org/abs/2612.26114) / [pdf](https://arxiv.org/pdf/2612.26114) |
+| 2026-12-16 | [Extending Behavior Foundation Models for Interaction-Aware Humanoid Control](https://arxiv.org/abs/2612.26057) | Kangning Yin, Weishuai Zeng, Xiang Zhuo, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.26057) / [pdf](https://arxiv.org/pdf/2612.26057) |
+| 2026-12-16 | [DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation](https://arxiv.org/abs/2612.25982) | Xiangyu Chen, Chuhao Zhou, Jiaxiao Shi, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.25982) / [pdf](https://arxiv.org/pdf/2612.25982) |
+| 2026-12-16 | [LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving](https://arxiv.org/abs/2612.25945) | Jinhyung Kim, Dowon Kim, Jung Min Lee, et al. | cs.RO, cs.CV, cs.LG | Simulation Data | [abs](https://arxiv.org/abs/2612.25945) / [pdf](https://arxiv.org/pdf/2612.25945) |
+| 2026-12-16 | [RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents](https://arxiv.org/abs/2612.25795) | Ziyang Sun, Rundong Jia, Yuhang Wang, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.25795) / [pdf](https://arxiv.org/pdf/2612.25795) |
+| 2026-12-16 | [World-Model-Based System Identification and Adaptive Humanoid Control](https://arxiv.org/abs/2612.25700) | Wenxi Chen, Vittorio Pastore, Alessandro Roncone, et al. | cs.RO, eess.SY | Sim-to-Real, Domain Randomization | [abs](https://arxiv.org/abs/2612.25700) / [pdf](https://arxiv.org/pdf/2612.25700) |
+| 2026-12-16 | [Comet: Growing Full-Body Motion from Egocentric Observations](https://arxiv.org/abs/2612.25656) | Chaitanya Patel, Mathis Petrovich, Davis Rempe, et al. | cs.CV, cs.GR, cs.RO | Trajectory Generation | [abs](https://arxiv.org/abs/2612.25656) / [pdf](https://arxiv.org/pdf/2612.25656) |
 | 2026-12-15 | [PokeBot: Physics-Ready Digital Twins from a Phone and a Poke](https://arxiv.org/abs/2612.25144) | Yuze Cai, Zehao Wen, Justin Ely, et al. | cs.RO, cs.AI | Sim-to-Real, Digital Twin / Real-to-Sim | [abs](https://arxiv.org/abs/2612.25144) / [pdf](https://arxiv.org/pdf/2612.25144) |
 | 2026-12-15 | [Hierarchical Policy Learning for Dexterous Manipulation: Status and Future](https://arxiv.org/abs/2612.24999) | Yunsong Zhou, Kailin Li, Xiaosong Jia, et al. | cs.RO, cs.CV | Simulation Data | [abs](https://arxiv.org/abs/2612.24999) / [pdf](https://arxiv.org/pdf/2612.24999) |
 | 2026-12-15 | [HROD: Hazard-Relevant Out-of-Distribution Detection via Semantic Variable Selection](https://arxiv.org/abs/2612.24829) | Ryota Ozaki, Shreyas Kousik | cs.RO, cs.AI, cs.LG | Simulation Data | [abs](https://arxiv.org/abs/2612.24829) / [pdf](https://arxiv.org/pdf/2612.24829) |
