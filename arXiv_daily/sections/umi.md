@@ -4,12 +4,13 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-23 · **Papers:** 128 · **Unique arXiv IDs:** 128
+**Coverage:** 2025-01-01 to 2026-12-23 · **Papers:** 129 · **Unique arXiv IDs:** 129
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-21 | [Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](https://arxiv.org/abs/2612.35592) | Zhilong Zhang, Yihao Sun, Longfei Li, et al. | cs.RO | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.35592) / [pdf](https://arxiv.org/pdf/2612.35592) |
 | 2026-12-17 | [EgoFusion: Joint Head-Wrist Visual-Inertial Odometry in the Wild](https://arxiv.org/abs/2612.28282) | Jiahao Ai, Kai Shi, Hairong Qu, et al. | cs.RO | In-the-Wild Teaching | [abs](https://arxiv.org/abs/2612.28282) / [pdf](https://arxiv.org/pdf/2612.28282) |
 | 2026-12-11 | [$Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration](https://arxiv.org/abs/2612.18396) | Sheng Yin, Rui Li, Jiabao Tang, et al. | cs.RO, cs.CV, cs.LG | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.18396) / [pdf](https://arxiv.org/pdf/2612.18396) |
 | 2026-12-11 | [Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer](https://arxiv.org/abs/2612.17795) | Jack Goler, Austin Patel, Chuer Pan, et al. | cs.RO | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.17795) / [pdf](https://arxiv.org/pdf/2612.17795) |
