@@ -4,12 +4,24 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 3160 · **Unique arXiv IDs:** 3160
+**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 3172 · **Unique arXiv IDs:** 3172
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-23 | [PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning](https://arxiv.org/abs/2612.39576) | Haoran Qin, Yunzhi Wu, Minghui Lin, et al. | cs.RO | Data Collection | [abs](https://arxiv.org/abs/2612.39576) / [pdf](https://arxiv.org/pdf/2612.39576) |
+| 2026-12-23 | [Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation](https://arxiv.org/abs/2612.39328) | Kunyi Tang, Shupei Gong, Haojie Zhang, et al. | cs.RO, cs.LG | Robot Dataset | [abs](https://arxiv.org/abs/2612.39328) / [pdf](https://arxiv.org/pdf/2612.39328) |
+| 2026-12-23 | [Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents](https://arxiv.org/abs/2612.39252) | Qingyu Fan, Yong Wang, Lei Zhou, et al. | cs.RO | Robot Dataset, Data Collection | [abs](https://arxiv.org/abs/2612.39252) / [pdf](https://arxiv.org/pdf/2612.39252) |
+| 2026-12-23 | [Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning](https://arxiv.org/abs/2612.39232) | Qi Shao, Guangyan Chen, Pengyu Shen, et al. | cs.RO | Robot Dataset, Data Collection | [abs](https://arxiv.org/abs/2612.39232) / [pdf](https://arxiv.org/pdf/2612.39232) |
+| 2026-12-23 | [MARPLE: Large Language Models Are Scalable Robot Policy Learners](https://arxiv.org/abs/2612.39169) | Shijie Lian, Dongnan Gui, Bin Yu, et al. | cs.RO, cs.AI, cs.CL | Robot Dataset | [abs](https://arxiv.org/abs/2612.39169) / [pdf](https://arxiv.org/pdf/2612.39169) |
+| 2026-12-23 | [Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](https://arxiv.org/abs/2612.39153) | Antony Silvetti-Schmitt, Yiran Luo, Frank Dellaert | cs.RO, cs.LG | Robot Dataset | [abs](https://arxiv.org/abs/2612.39153) / [pdf](https://arxiv.org/pdf/2612.39153) |
+| 2026-12-23 | [From Robot Data to a Lightweight Structure: Dimensioning and Optimizing a Quadruped Robot](https://arxiv.org/abs/2612.39072) | Akash Kumar, Arman Suman, Jagadeesh Kadiyam | cs.RO | Robot Dataset | [abs](https://arxiv.org/abs/2612.39072) / [pdf](https://arxiv.org/pdf/2612.39072) |
+| 2026-12-23 | [JevBot: Embodied Decision Models as Efficient Robot-Use Agents](https://arxiv.org/abs/2612.38446) | Tianshan Zhang, Arsh Chawla, Akira Zhao, et al. | cs.RO | Robot Dataset | [abs](https://arxiv.org/abs/2612.38446) / [pdf](https://arxiv.org/pdf/2612.38446) |
+| 2026-12-23 | [Generative Co-Design for Soft-Body Locomotion](https://arxiv.org/abs/2612.38439) | Qiuan Yang, Changyu Hu, Yanke Qu, et al. | cs.GR, cs.RO | Data Collection | [abs](https://arxiv.org/abs/2612.38439) / [pdf](https://arxiv.org/pdf/2612.38439) |
+| 2026-12-23 | [Code of Conduct: Code-Only Policies for Embodied Urban Navigation](https://arxiv.org/abs/2612.38342) | Alan Liang, Mengyang Li, Shengmin Song, et al. | cs.RO, cs.CV | Autonomous Collection | [abs](https://arxiv.org/abs/2612.38342) / [pdf](https://arxiv.org/pdf/2612.38342) |
+| 2026-12-23 | [WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306) | Guangyang Wu, Zhibin Qin, Wenting Luan, et al. | cs.RO, cs.AI | Robot Dataset, Human Intervention | [abs](https://arxiv.org/abs/2612.38306) / [pdf](https://arxiv.org/pdf/2612.38306) |
+| 2026-12-23 | [Exo-UMI: An In-the-Wild Robot Teaching System with Exoskeleton Tracking and the Action-Conditioned Tactile Expert](https://arxiv.org/abs/2612.38187) | Pengyu An, Yancong Wei, Yu Zhang, et al. | cs.RO | Robot Dataset, Data Collection | [abs](https://arxiv.org/abs/2612.38187) / [pdf](https://arxiv.org/pdf/2612.38187) |
 | 2026-12-22 | [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://arxiv.org/abs/2612.37610) | Geyi Fan, Yuji Wang, Yi Su, et al. | cs.RO, cs.AI | Data Collection, Autonomous Collection | [abs](https://arxiv.org/abs/2612.37610) / [pdf](https://arxiv.org/pdf/2612.37610) |
 | 2026-12-22 | [Sensorless Bilateral Force Feedback for Low-Cost Scaled Teleoperation](https://arxiv.org/abs/2612.37569) | Leonardo Camacho Peláez | cs.RO, cs.HC | Teleoperation | [abs](https://arxiv.org/abs/2612.37569) / [pdf](https://arxiv.org/pdf/2612.37569) |
 | 2026-12-22 | [Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?](https://arxiv.org/abs/2612.37522) | Douyu Wu, Yinghua Hong, Gengxiong Zhuang, et al. | cs.RO | Robot Dataset | [abs](https://arxiv.org/abs/2612.37522) / [pdf](https://arxiv.org/pdf/2612.37522) |

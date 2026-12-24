@@ -4,12 +4,14 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 129 · **Unique arXiv IDs:** 129
+**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 131 · **Unique arXiv IDs:** 131
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-23 | [PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning](https://arxiv.org/abs/2612.39576) | Haoran Qin, Yunzhi Wu, Minghui Lin, et al. | cs.RO | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.39576) / [pdf](https://arxiv.org/pdf/2612.39576) |
+| 2026-12-23 | [Exo-UMI: An In-the-Wild Robot Teaching System with Exoskeleton Tracking and the Action-Conditioned Tactile Expert](https://arxiv.org/abs/2612.38187) | Pengyu An, Yancong Wei, Yu Zhang, et al. | cs.RO | Universal Manipulation Interface, In-the-Wild Teaching | [abs](https://arxiv.org/abs/2612.38187) / [pdf](https://arxiv.org/pdf/2612.38187) |
 | 2026-12-21 | [Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](https://arxiv.org/abs/2612.35592) | Zhilong Zhang, Yihao Sun, Longfei Li, et al. | cs.RO | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.35592) / [pdf](https://arxiv.org/pdf/2612.35592) |
 | 2026-12-17 | [EgoFusion: Joint Head-Wrist Visual-Inertial Odometry in the Wild](https://arxiv.org/abs/2612.28282) | Jiahao Ai, Kai Shi, Hairong Qu, et al. | cs.RO | In-the-Wild Teaching | [abs](https://arxiv.org/abs/2612.28282) / [pdf](https://arxiv.org/pdf/2612.28282) |
 | 2026-12-11 | [$Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration](https://arxiv.org/abs/2612.18396) | Sheng Yin, Rui Li, Jiabao Tang, et al. | cs.RO, cs.CV, cs.LG | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.18396) / [pdf](https://arxiv.org/pdf/2612.18396) |

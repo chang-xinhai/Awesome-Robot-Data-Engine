@@ -4,12 +4,18 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 2972 · **Unique arXiv IDs:** 2972
+**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 2978 · **Unique arXiv IDs:** 2978
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-23 | [TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation](https://arxiv.org/abs/2612.39639) | Xingting Li, Yifan Han, Yue Yuan, et al. | cs.RO | Affordance / Contact | [abs](https://arxiv.org/abs/2612.39639) / [pdf](https://arxiv.org/pdf/2612.39639) |
+| 2026-12-23 | [FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation](https://arxiv.org/abs/2612.39492) | Jiaju Yin, Ke Zhang, Jie Tan, et al. | cs.RO | Hand-Object Interaction | [abs](https://arxiv.org/abs/2612.39492) / [pdf](https://arxiv.org/pdf/2612.39492) |
+| 2026-12-23 | [Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents](https://arxiv.org/abs/2612.39252) | Qingyu Fan, Yong Wang, Lei Zhou, et al. | cs.RO | Egocentric, Hand-Object Interaction, Human Demonstration | [abs](https://arxiv.org/abs/2612.39252) / [pdf](https://arxiv.org/pdf/2612.39252) |
+| 2026-12-23 | [Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning](https://arxiv.org/abs/2612.39232) | Qi Shao, Guangyan Chen, Pengyu Shen, et al. | cs.RO | Human Video, Human Demonstration, Human-to-Robot | [abs](https://arxiv.org/abs/2612.39232) / [pdf](https://arxiv.org/pdf/2612.39232) |
+| 2026-12-23 | [RISE: Reconstructing Interactive 3D Scene from a Single Image](https://arxiv.org/abs/2612.38588) | Xiaocong Zeng, Zehuan Huang, Yiran Qin, et al. | cs.CV, cs.AI | Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.38588) / [pdf](https://arxiv.org/pdf/2612.38588) |
+| 2026-12-23 | [BEYOND: A Dataset for Seven Layers of Human Interaction Understanding beyond Action Recognition](https://arxiv.org/abs/2612.38095) | Bishoy Galoaa, Oliver Fritsche, Shahid Kamal, et al. | cs.CV | Egocentric | [abs](https://arxiv.org/abs/2612.38095) / [pdf](https://arxiv.org/pdf/2612.38095) |
 | 2026-12-22 | [EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](https://arxiv.org/abs/2612.37754) | Kyungwon Cho, Byungjun Kim, Shengze Wang, et al. | cs.CV | Egocentric | [abs](https://arxiv.org/abs/2612.37754) / [pdf](https://arxiv.org/pdf/2612.37754) |
 | 2026-12-22 | [Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction](https://arxiv.org/abs/2612.37736) | Robin Courant, Vicky Kalogeiton, Iasonas Kokkinos | cs.CV, cs.GR, cs.RO | Egocentric | [abs](https://arxiv.org/abs/2612.37736) / [pdf](https://arxiv.org/pdf/2612.37736) |
 | 2026-12-22 | [Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video](https://arxiv.org/abs/2612.37691) | Hojune Kim, Vishal Subbiah, Kota Kondo, et al. | cs.RO | Human Video, Human Demonstration | [abs](https://arxiv.org/abs/2612.37691) / [pdf](https://arxiv.org/pdf/2612.37691) |

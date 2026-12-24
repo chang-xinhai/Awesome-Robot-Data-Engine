@@ -4,17 +4,23 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 3583 · **Unique arXiv IDs:** 3583
+**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 3589 · **Unique arXiv IDs:** 3589
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-23 | [LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control](https://arxiv.org/abs/2612.39159) | Zeru Zhao, Junhao Li, Yujun Liang, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.39159) / [pdf](https://arxiv.org/pdf/2612.39159) |
+| 2026-12-23 | [LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery](https://arxiv.org/abs/2612.38887) | Jaehyeok Oh, Yongmyeong Kwon, Joonhee Ryoo, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.38887) / [pdf](https://arxiv.org/pdf/2612.38887) |
+| 2026-12-23 | [Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning](https://arxiv.org/abs/2612.38754) | Devdutt Subhasish, Henrik Hose, Bernd Frauenknecht, et al. | cs.RO, cs.LG | Sim-to-Real, Domain Randomization | [abs](https://arxiv.org/abs/2612.38754) / [pdf](https://arxiv.org/pdf/2612.38754) |
+| 2026-12-23 | [RISE: Reconstructing Interactive 3D Scene from a Single Image](https://arxiv.org/abs/2612.38588) | Xiaocong Zeng, Zehuan Huang, Yiran Qin, et al. | cs.CV, cs.AI | Simulation-Ready Asset, Digital Twin / Real-to-Sim | [abs](https://arxiv.org/abs/2612.38588) / [pdf](https://arxiv.org/pdf/2612.38588) |
+| 2026-12-23 | [DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success](https://arxiv.org/abs/2612.38303) | Langyong Shi, Pengfei Wang, Runru Zhang, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.38303) / [pdf](https://arxiv.org/pdf/2612.38303) |
+| 2026-12-23 | [Litchi: A Multiscale Agentic Simulator for Physical AI](https://arxiv.org/abs/2612.38163) | Wanqi Zhong, Tianyu Xin, Jiankun Zhong, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.38163) / [pdf](https://arxiv.org/pdf/2612.38163) |
 | 2026-12-22 | [Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction](https://arxiv.org/abs/2612.37736) | Robin Courant, Vicky Kalogeiton, Iasonas Kokkinos | cs.CV, cs.GR, cs.RO | Synthetic Data, Trajectory Generation | [abs](https://arxiv.org/abs/2612.37736) / [pdf](https://arxiv.org/pdf/2612.37736) |
 | 2026-12-22 | [Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](https://arxiv.org/abs/2612.37544) | Ciem Cornelissen, David Vander Mijnsbrugge, Pieter Simoens | cs.RO, cs.AI | Simulation Data | [abs](https://arxiv.org/abs/2612.37544) / [pdf](https://arxiv.org/pdf/2612.37544) |
 | 2026-12-22 | [PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction](https://arxiv.org/abs/2612.37531) | Wenjiang Xu, Yanan Hao, Pengfei Yi, et al. | cs.RO | Trajectory Generation | [abs](https://arxiv.org/abs/2612.37531) / [pdf](https://arxiv.org/pdf/2612.37531) |
 | 2026-12-22 | [Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?](https://arxiv.org/abs/2612.37522) | Douyu Wu, Yinghua Hong, Gengxiong Zhuang, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.37522) / [pdf](https://arxiv.org/pdf/2612.37522) |
-| 2026-12-22 | [AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328) | Xin Fei, Yuhong Chen, Jiawei Li, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.37328) / [pdf](https://arxiv.org/pdf/2612.37328) |
+| 2026-12-22 | [AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328) | Xin Fei, Yuhong Chen, Jiawei Li, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.37328) / [pdf](https://arxiv.org/pdf/2612.37328) |
 | 2026-12-22 | [LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking](https://arxiv.org/abs/2612.37273) | Yuan Tang, Kaiwen Zhang, Chonglin Sun, et al. | cs.CV, cs.AI, cs.RO | Trajectory Generation | [abs](https://arxiv.org/abs/2612.37273) / [pdf](https://arxiv.org/pdf/2612.37273) |
 | 2026-12-22 | [VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation](https://arxiv.org/abs/2612.36946) | Tianqi Zhu, Jiangtong Wang, Cong Li, et al. | cs.RO | Digital Twin / Real-to-Sim | [abs](https://arxiv.org/abs/2612.36946) / [pdf](https://arxiv.org/pdf/2612.36946) |
 | 2026-12-22 | [WhereMoves: Informative and Efficient Point Trajectory WAMs by Anticipating Where Motion Will Occur](https://arxiv.org/abs/2612.36837) | Om Khangaonkar, Ahmadreza Moradipari, Kyungtae Han, et al. | cs.CV, cs.LG, cs.RO | Trajectory Generation | [abs](https://arxiv.org/abs/2612.36837) / [pdf](https://arxiv.org/pdf/2612.36837) |
