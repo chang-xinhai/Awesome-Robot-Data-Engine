@@ -4,12 +4,25 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-25 · **Papers:** 3172 · **Unique arXiv IDs:** 3172
+**Coverage:** 2025-01-01 to 2026-12-25 · **Papers:** 3185 · **Unique arXiv IDs:** 3185
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-24 | [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454) | Ying Wu, Boxuan Dong, Heshuai Li, et al. | cs.RO, cs.AI, cs.CV | Robot Dataset | [abs](https://arxiv.org/abs/2612.41454) / [pdf](https://arxiv.org/pdf/2612.41454) |
+| 2026-12-24 | [AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209) | Haoyin Fan, Yifan Zhang, Xu Yang, et al. | cs.RO, cs.AI, cs.CV | Teleoperation | [abs](https://arxiv.org/abs/2612.41209) / [pdf](https://arxiv.org/pdf/2612.41209) |
+| 2026-12-24 | [MoRA-World: A World Robots Can Practice In](https://arxiv.org/abs/2612.40964) | Ye Fang, Shuai Yang, Xin Ma, et al. | cs.CV, cs.RO | Teleoperation | [abs](https://arxiv.org/abs/2612.40964) / [pdf](https://arxiv.org/pdf/2612.40964) |
+| 2026-12-24 | [SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948) | Wenzhi He, Yang Li | cs.RO, cs.CV | Robot Dataset, Data Collection | [abs](https://arxiv.org/abs/2612.40948) / [pdf](https://arxiv.org/pdf/2612.40948) |
+| 2026-12-24 | [Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning](https://arxiv.org/abs/2612.40758) | Ming Yang, Lulu Tang, Zhaowei Lu, et al. | cs.RO | Teleoperation, Robot Dataset | [abs](https://arxiv.org/abs/2612.40758) / [pdf](https://arxiv.org/pdf/2612.40758) |
+| 2026-12-24 | [EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](https://arxiv.org/abs/2612.40587) | Zhian Su, Wei Yu, Yicheng Ma, et al. | cs.RO | Robot Dataset, Scalable Demonstrations | [abs](https://arxiv.org/abs/2612.40587) / [pdf](https://arxiv.org/pdf/2612.40587) |
+| 2026-12-24 | [LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://arxiv.org/abs/2612.40549) | Jiaming Wang | cs.RO | Autonomous Collection | [abs](https://arxiv.org/abs/2612.40549) / [pdf](https://arxiv.org/pdf/2612.40549) |
+| 2026-12-24 | [Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions](https://arxiv.org/abs/2612.40520) | Junsung Park, Jaehwi Song, Byeongguk Jeon, et al. | cs.RO, cs.CV | Robot Dataset | [abs](https://arxiv.org/abs/2612.40520) / [pdf](https://arxiv.org/pdf/2612.40520) |
+| 2026-12-24 | [STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](https://arxiv.org/abs/2612.40330) | Chang Liu, Sibo Tian, Jiuzhou Lei, et al. | cs.RO | Autonomous Collection | [abs](https://arxiv.org/abs/2612.40330) / [pdf](https://arxiv.org/pdf/2612.40330) |
+| 2026-12-24 | [NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements](https://arxiv.org/abs/2612.40204) | Aniket Gupta, Zihao Dong, Ajinkya Bhandare, et al. | cs.RO | Robot Dataset | [abs](https://arxiv.org/abs/2612.40204) / [pdf](https://arxiv.org/pdf/2612.40204) |
+| 2026-12-23 | [NetScribe: Learning to Write Robot Policy Networks from Expert Networks](https://arxiv.org/abs/2612.40615) | Wenzhen Li, Haojian Huang, Xiaofang Wu, et al. | cs.AI, cs.RO | Human Intervention | [abs](https://arxiv.org/abs/2612.40615) / [pdf](https://arxiv.org/pdf/2612.40615) |
+| 2026-12-23 | [What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing](https://arxiv.org/abs/2612.39999) | Xinyuan Liu, Ransalu Senanayake | cs.RO, cs.LG | Data Collection | [abs](https://arxiv.org/abs/2612.39999) / [pdf](https://arxiv.org/pdf/2612.39999) |
+| 2026-12-23 | [O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video](https://arxiv.org/abs/2612.39984) | Pavan Mantripragada, Tszyu Mickey Lin, Sehaj Singh, et al. | cs.RO, cs.AI, cs.CV | Robot Dataset | [abs](https://arxiv.org/abs/2612.39984) / [pdf](https://arxiv.org/pdf/2612.39984) |
 | 2026-12-23 | [PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning](https://arxiv.org/abs/2612.39576) | Haoran Qin, Yunzhi Wu, Minghui Lin, et al. | cs.RO | Data Collection | [abs](https://arxiv.org/abs/2612.39576) / [pdf](https://arxiv.org/pdf/2612.39576) |
 | 2026-12-23 | [Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation](https://arxiv.org/abs/2612.39328) | Kunyi Tang, Shupei Gong, Haojie Zhang, et al. | cs.RO, cs.LG | Robot Dataset | [abs](https://arxiv.org/abs/2612.39328) / [pdf](https://arxiv.org/pdf/2612.39328) |
 | 2026-12-23 | [Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents](https://arxiv.org/abs/2612.39252) | Qingyu Fan, Yong Wang, Lei Zhou, et al. | cs.RO | Robot Dataset, Data Collection | [abs](https://arxiv.org/abs/2612.39252) / [pdf](https://arxiv.org/pdf/2612.39252) |

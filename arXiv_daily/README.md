@@ -2,16 +2,16 @@
 
 > A high-recall candidate archive for manual curation into [Awesome Robot Data Engine](../README.md). It is intentionally broader than the curated list.
 
-**Coverage:** 2025-01-01 to 2026-12-25 · **Unique papers:** 7964
+**Coverage:** 2025-01-01 to 2026-12-25 · **Unique papers:** 7995
 
 ## Sections
 
 | Section | Papers | Scope |
 | :------ | -----: | :---- |
-| [Robot-Centric](sections/robot-centric.md) | 3172 | Real-robot collection, teleoperation, intervention, datasets, and processing |
+| [Robot-Centric](sections/robot-centric.md) | 3185 | Real-robot collection, teleoperation, intervention, datasets, and processing |
 | [UMI](sections/umi.md) | 131 | Portable manipulation interfaces, robot-free demonstrations, and UMI recovery |
-| [Human / Egocentric](sections/human-egocentric.md) | 2978 | Human video, HOI, tracking, reconstruction, action extraction, and retargeting |
-| [Simulation](sections/simulation.md) | 3589 | Synthetic demonstrations, environments, assets, sensors, and sim–real systems |
+| [Human / Egocentric](sections/human-egocentric.md) | 2991 | Human video, HOI, tracking, reconstruction, action extraction, and retargeting |
+| [Simulation](sections/simulation.md) | 3603 | Synthetic demonstrations, environments, assets, sensors, and sim–real systems |
 
 A paper is stored once in [`data/papers.json`](data/papers.json) but may appear in multiple generated views. The archive uses arXiv `v1` dates and is updated daily by GitHub Actions. Promotion to the root README is always manual.
 
@@ -19,16 +19,16 @@ A paper is stored once in [`data/papers.json`](data/papers.json) but may appear 
 
 ### Robot-Centric
 
-- 2026-12-23 — [PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning](https://arxiv.org/abs/2612.39576)
-- 2026-12-23 — [Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation](https://arxiv.org/abs/2612.39328)
-- 2026-12-23 — [Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents](https://arxiv.org/abs/2612.39252)
-- 2026-12-23 — [Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning](https://arxiv.org/abs/2612.39232)
-- 2026-12-23 — [MARPLE: Large Language Models Are Scalable Robot Policy Learners](https://arxiv.org/abs/2612.39169)
-- 2026-12-23 — [Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](https://arxiv.org/abs/2612.39153)
-- 2026-12-23 — [From Robot Data to a Lightweight Structure: Dimensioning and Optimizing a Quadruped Robot](https://arxiv.org/abs/2612.39072)
-- 2026-12-23 — [JevBot: Embodied Decision Models as Efficient Robot-Use Agents](https://arxiv.org/abs/2612.38446)
-- 2026-12-23 — [Generative Co-Design for Soft-Body Locomotion](https://arxiv.org/abs/2612.38439)
-- 2026-12-23 — [Code of Conduct: Code-Only Policies for Embodied Urban Navigation](https://arxiv.org/abs/2612.38342)
+- 2026-12-24 — [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454)
+- 2026-12-24 — [AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209)
+- 2026-12-24 — [MoRA-World: A World Robots Can Practice In](https://arxiv.org/abs/2612.40964)
+- 2026-12-24 — [SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948)
+- 2026-12-24 — [Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning](https://arxiv.org/abs/2612.40758)
+- 2026-12-24 — [EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](https://arxiv.org/abs/2612.40587)
+- 2026-12-24 — [LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://arxiv.org/abs/2612.40549)
+- 2026-12-24 — [Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions](https://arxiv.org/abs/2612.40520)
+- 2026-12-24 — [STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](https://arxiv.org/abs/2612.40330)
+- 2026-12-24 — [NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements](https://arxiv.org/abs/2612.40204)
 
 ### UMI
 
@@ -45,29 +45,29 @@ A paper is stored once in [`data/papers.json`](data/papers.json) but may appear 
 
 ### Human / Egocentric
 
-- 2026-12-23 — [TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation](https://arxiv.org/abs/2612.39639)
-- 2026-12-23 — [FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation](https://arxiv.org/abs/2612.39492)
-- 2026-12-23 — [Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents](https://arxiv.org/abs/2612.39252)
-- 2026-12-23 — [Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning](https://arxiv.org/abs/2612.39232)
-- 2026-12-23 — [RISE: Reconstructing Interactive 3D Scene from a Single Image](https://arxiv.org/abs/2612.38588)
-- 2026-12-23 — [BEYOND: A Dataset for Seven Layers of Human Interaction Understanding beyond Action Recognition](https://arxiv.org/abs/2612.38095)
-- 2026-12-22 — [EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](https://arxiv.org/abs/2612.37754)
-- 2026-12-22 — [Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction](https://arxiv.org/abs/2612.37736)
-- 2026-12-22 — [Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video](https://arxiv.org/abs/2612.37691)
-- 2026-12-22 — [Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?](https://arxiv.org/abs/2612.37522)
+- 2026-12-24 — [Allo3DLM: Video-Free Motion Captioning in the Context of Environment](https://arxiv.org/abs/2612.41351)
+- 2026-12-24 — [PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction](https://arxiv.org/abs/2612.41247)
+- 2026-12-24 — [YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations](https://arxiv.org/abs/2612.41243)
+- 2026-12-24 — [Manicraft: Agentic Manipulation of Articulated Objects](https://arxiv.org/abs/2612.41040)
+- 2026-12-24 — [DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos](https://arxiv.org/abs/2612.40788)
+- 2026-12-24 — [Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning](https://arxiv.org/abs/2612.40758)
+- 2026-12-24 — [LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning](https://arxiv.org/abs/2612.40699)
+- 2026-12-24 — [LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?](https://arxiv.org/abs/2612.40583)
+- 2026-12-24 — [Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions](https://arxiv.org/abs/2612.40520)
+- 2026-12-24 — [HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction](https://arxiv.org/abs/2612.40471)
 
 ### Simulation
 
-- 2026-12-23 — [LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control](https://arxiv.org/abs/2612.39159)
-- 2026-12-23 — [LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery](https://arxiv.org/abs/2612.38887)
-- 2026-12-23 — [Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning](https://arxiv.org/abs/2612.38754)
-- 2026-12-23 — [RISE: Reconstructing Interactive 3D Scene from a Single Image](https://arxiv.org/abs/2612.38588)
-- 2026-12-23 — [DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success](https://arxiv.org/abs/2612.38303)
-- 2026-12-23 — [Litchi: A Multiscale Agentic Simulator for Physical AI](https://arxiv.org/abs/2612.38163)
-- 2026-12-22 — [Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction](https://arxiv.org/abs/2612.37736)
-- 2026-12-22 — [Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](https://arxiv.org/abs/2612.37544)
-- 2026-12-22 — [PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction](https://arxiv.org/abs/2612.37531)
-- 2026-12-22 — [Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?](https://arxiv.org/abs/2612.37522)
+- 2026-12-24 — [ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](https://arxiv.org/abs/2612.41434)
+- 2026-12-24 — [AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209)
+- 2026-12-24 — [One-shot contact-rich manipulation via keypoint-anchored retargeting](https://arxiv.org/abs/2612.41192)
+- 2026-12-24 — [COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback](https://arxiv.org/abs/2612.41132)
+- 2026-12-24 — [MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs](https://arxiv.org/abs/2612.41128)
+- 2026-12-24 — [Manicraft: Agentic Manipulation of Articulated Objects](https://arxiv.org/abs/2612.41040)
+- 2026-12-24 — [$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models](https://arxiv.org/abs/2612.40976)
+- 2026-12-24 — [MoRA-World: A World Robots Can Practice In](https://arxiv.org/abs/2612.40964)
+- 2026-12-24 — [SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948)
+- 2026-12-24 — [LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning](https://arxiv.org/abs/2612.40699)
 
 ## Method
 
