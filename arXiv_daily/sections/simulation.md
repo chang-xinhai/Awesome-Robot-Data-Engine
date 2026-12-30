@@ -4,12 +4,25 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-30 · **Papers:** 3631 · **Unique arXiv IDs:** 3631
+**Coverage:** 2025-01-01 to 2026-12-30 · **Papers:** 3644 · **Unique arXiv IDs:** 3644
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-29 | [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://arxiv.org/abs/2612.47164) | Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, et al. | cs.RO, cs.AI | Simulation Data | [abs](https://arxiv.org/abs/2612.47164) / [pdf](https://arxiv.org/pdf/2612.47164) |
+| 2026-12-29 | [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093) | Lei Huang, Abhay Deshpande, Samuel M. Batema, et al. | cs.RO | Simulation Data, World Simulator | [abs](https://arxiv.org/abs/2612.47093) / [pdf](https://arxiv.org/pdf/2612.47093) |
+| 2026-12-29 | [RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors](https://arxiv.org/abs/2612.46448) | Sven Hinderer, Bin Yang | cs.RO, eess.SP | Simulation Data | [abs](https://arxiv.org/abs/2612.46448) / [pdf](https://arxiv.org/pdf/2612.46448) |
+| 2026-12-29 | [Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning](https://arxiv.org/abs/2612.46278) | Jian Kim, Sinjae Kang, JaeHyeok Doo, et al. | cs.RO, cs.AI, cs.CR | Simulation Data | [abs](https://arxiv.org/abs/2612.46278) / [pdf](https://arxiv.org/pdf/2612.46278) |
+| 2026-12-29 | [Code-Guided Policy Learning](https://arxiv.org/abs/2612.46251) | Yaoyutong Shen, Di Wu, Dongchen Zheng, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.46251) / [pdf](https://arxiv.org/pdf/2612.46251) |
+| 2026-12-29 | [Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement](https://arxiv.org/abs/2612.46234) | Hanjiang Hu, Silong Yong, Cheng Yang, et al. | cs.RO | Simulation Data, Sim-to-Real | [abs](https://arxiv.org/abs/2612.46234) / [pdf](https://arxiv.org/pdf/2612.46234) |
+| 2026-12-29 | [On Relational Contact Grounding for Visual Robotic Manipulation from Play](https://arxiv.org/abs/2612.46151) | Adam T. Müller, Nicolaj C. Stache, Robby T. Tan | cs.RO | Trajectory Generation | [abs](https://arxiv.org/abs/2612.46151) / [pdf](https://arxiv.org/pdf/2612.46151) |
+| 2026-12-29 | [Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation](https://arxiv.org/abs/2612.45925) | Jiahao Zhao, Chaofan Yang, Mingjun Yang, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.45925) / [pdf](https://arxiv.org/pdf/2612.45925) |
+| 2026-12-28 | [Failure-Driven Flywheel](https://arxiv.org/abs/2612.46009) | Heliang Pu, Yeyi Chen, Yunpeng Xiong, et al. | cs.RO, cs.LG | Simulation Data, Synthetic Data | [abs](https://arxiv.org/abs/2612.46009) / [pdf](https://arxiv.org/pdf/2612.46009) |
+| 2026-12-28 | [EmoLo: Emotion-Inspired Expressive Locomotion via Single-Policy Reinforcement Learning on Low-Cost Bipedal Robots](https://arxiv.org/abs/2612.45594) | Masato Kobayashi | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.45594) / [pdf](https://arxiv.org/pdf/2612.45594) |
+| 2026-12-28 | [Agentic Interactive Real-to-Sim for Robotic Manipulation](https://arxiv.org/abs/2612.45572) | Jiaxin Yang, Zofie Christian, Pranay Thangeda, et al. | cs.RO | Simulation Data, Sim-to-Real | [abs](https://arxiv.org/abs/2612.45572) / [pdf](https://arxiv.org/pdf/2612.45572) |
+| 2026-12-28 | [FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL](https://arxiv.org/abs/2612.45543) | Zhanxiang Cao, Simiao Wang, Mingrui Yu, et al. | cs.RO, cs.LG | Domain Randomization | [abs](https://arxiv.org/abs/2612.45543) / [pdf](https://arxiv.org/pdf/2612.45543) |
+| 2026-12-28 | [Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin](https://arxiv.org/abs/2612.45470) | Simon Cowling | cs.RO, cs.LG | Digital Twin / Real-to-Sim | [abs](https://arxiv.org/abs/2612.45470) / [pdf](https://arxiv.org/pdf/2612.45470) |
 | 2026-12-28 | [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377) | Chongyu Fan, Gaowen Liu, Ramana Rao Kompella, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.45377) / [pdf](https://arxiv.org/pdf/2612.45377) |
 | 2026-12-28 | [ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation](https://arxiv.org/abs/2612.45318) | Yumin Liu, Zeyu Shen, Zhiming Sun, et al. | cs.RO | Simulation Data, Trajectory Generation | [abs](https://arxiv.org/abs/2612.45318) / [pdf](https://arxiv.org/pdf/2612.45318) |
 | 2026-12-28 | [Gamification Is All You Need](https://arxiv.org/abs/2612.45075) | Bill X. Huang, Hui Xie, Jinxin Yao, et al. | cs.RO | Digital Twin / Real-to-Sim | [abs](https://arxiv.org/abs/2612.45075) / [pdf](https://arxiv.org/pdf/2612.45075) |
