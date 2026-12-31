@@ -4,12 +4,18 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-31 · **Papers:** 3222 · **Unique arXiv IDs:** 3222
+**Coverage:** 2025-01-01 to 2026-12-31 · **Papers:** 3227 · **Unique arXiv IDs:** 3227
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-30 | [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157) | Xuchuan Chen, Zekun Qi, Yintianrun Zhang, et al. | cs.RO, cs.AI, cs.CV | Teleoperation | [abs](https://arxiv.org/abs/2612.49157) / [pdf](https://arxiv.org/pdf/2612.49157) |
+| 2026-12-30 | [MEMI: Reverse-Engineering What Robots Should Remember](https://arxiv.org/abs/2612.48606) | Sooyoung Ryu, Yinpei Dai, Yilun Du, et al. | cs.RO | Autonomous Collection | [abs](https://arxiv.org/abs/2612.48606) / [pdf](https://arxiv.org/pdf/2612.48606) |
+| 2026-12-30 | [RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations](https://arxiv.org/abs/2612.48582) | Wenqi Jiang, Qi Wen | cs.RO, cs.IR | Robot Dataset | [abs](https://arxiv.org/abs/2612.48582) / [pdf](https://arxiv.org/pdf/2612.48582) |
+| 2026-12-30 | [WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model](https://arxiv.org/abs/2612.48085) | Guanjie Chen, Runjia Qian, Zile Wang, et al. | cs.RO, cs.AI, cs.CV | Teleoperation, Robot Dataset | [abs](https://arxiv.org/abs/2612.48085) / [pdf](https://arxiv.org/pdf/2612.48085) |
+| 2026-12-30 | [EgoHID: Video-based Human Identification from an Egocentric Perspective](https://arxiv.org/abs/2612.47925) | Shiwen Cao, Chuanfu Shen, Zirui Zhou, et al. | cs.CV | Robot Dataset | [abs](https://arxiv.org/abs/2612.47925) / [pdf](https://arxiv.org/pdf/2612.47925) |
+| 2026-12-30 | [TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation](https://arxiv.org/abs/2612.47800) | Chak-Wing Mak, Zewen Yang, Xiaojie Zhang, et al. | cs.RO, cs.LG | Teleoperation | [abs](https://arxiv.org/abs/2612.47800) / [pdf](https://arxiv.org/pdf/2612.47800) |
 | 2026-12-29 | [Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations](https://arxiv.org/abs/2612.46774) | Mingxi Jiang, Zikang Chen, Xinran Yu, et al. | cs.RO, cs.AI, cs.LG | Autonomous Collection | [abs](https://arxiv.org/abs/2612.46774) / [pdf](https://arxiv.org/pdf/2612.46774) |
 | 2026-12-29 | [Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning](https://arxiv.org/abs/2612.46278) | Jian Kim, Sinjae Kang, JaeHyeok Doo, et al. | cs.RO, cs.AI, cs.CR | Data Collection, Scalable Demonstrations | [abs](https://arxiv.org/abs/2612.46278) / [pdf](https://arxiv.org/pdf/2612.46278) |
 | 2026-12-29 | [Deixis: Following Counterfactual Robot Instructions through Two Points](https://arxiv.org/abs/2612.46275) | Zijie Jin, Shuai Zhao, Chaomin Huang, et al. | cs.RO, cs.CL, cs.CV | Robot Dataset | [abs](https://arxiv.org/abs/2612.46275) / [pdf](https://arxiv.org/pdf/2612.46275) |
@@ -38,7 +44,6 @@
 | 2026-12-27 | [E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents](https://arxiv.org/abs/2612.43366) | Lingwei Dang, Yang Liu, Hanzhang Tu, et al. | cs.RO | Autonomous Collection | [abs](https://arxiv.org/abs/2612.43366) / [pdf](https://arxiv.org/pdf/2612.43366) |
 | 2026-12-27 | [Value Sim-to-Real: Simulation Values for Efficient Real-World RL](https://arxiv.org/abs/2612.43279) | Weijun Dong, Yilin Wang, Jiawei Fu, et al. | cs.RO | Robot Dataset, Data Collection | [abs](https://arxiv.org/abs/2612.43279) / [pdf](https://arxiv.org/pdf/2612.43279) |
 | 2026-12-26 | [RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves](https://arxiv.org/abs/2612.43061) | Yunbei Zhang, Janet Wang, Yue Yang, et al. | cs.RO | Autonomous Collection | [abs](https://arxiv.org/abs/2612.43061) / [pdf](https://arxiv.org/pdf/2612.43061) |
-| 2026-12-26 | [Do Embodied In-Context Learners Infer Physics from Demonstrations?](https://arxiv.org/abs/2612.42983) | Kaizhen Tan, Xin Xu, Siru Tao, et al. | cs.RO, cs.LG | Robot Dataset | [abs](https://arxiv.org/abs/2612.42983) / [pdf](https://arxiv.org/pdf/2612.42983) |
 | 2026-12-26 | [TACER: Verified 3D Tabletop Scene Generation for Simulation and Interaction](https://arxiv.org/abs/2612.42928) | Ruijie Xu, Huiwen Luo, Zhanghan Xu, et al. | cs.RO | Data Collection | [abs](https://arxiv.org/abs/2612.42928) / [pdf](https://arxiv.org/pdf/2612.42928) |
 | 2026-12-26 | [POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.42774) | Hongming Chen, Yudong Fan, Qize Yu, et al. | cs.RO | Teleoperation | [abs](https://arxiv.org/abs/2612.42774) / [pdf](https://arxiv.org/pdf/2612.42774) |
 | 2026-12-26 | [ReFlex: Real-Time Failure Monitoring and Pose-Adaptive Recovery Across Tasks](https://arxiv.org/abs/2612.42731) | Tuyun Shang, Lei Zhang, Zeyu Zhang, et al. | cs.RO | Human Intervention, Autonomous Collection | [abs](https://arxiv.org/abs/2612.42731) / [pdf](https://arxiv.org/pdf/2612.42731) |

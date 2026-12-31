@@ -4,12 +4,24 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-31 · **Papers:** 3020 · **Unique arXiv IDs:** 3020
+**Coverage:** 2025-01-01 to 2026-12-31 · **Papers:** 3032 · **Unique arXiv IDs:** 3032
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-30 | [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157) | Xuchuan Chen, Zekun Qi, Yintianrun Zhang, et al. | cs.RO, cs.AI, cs.CV | Egocentric, Hand-Object Interaction, Human Video, Human Demonstration, Affordance / Contact | [abs](https://arxiv.org/abs/2612.49157) / [pdf](https://arxiv.org/pdf/2612.49157) |
+| 2026-12-30 | [Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective](https://arxiv.org/abs/2612.49009) | Sheikh Waqas Akhtar | cs.RO, cs.LG | Affordance / Contact | [abs](https://arxiv.org/abs/2612.49009) / [pdf](https://arxiv.org/pdf/2612.49009) |
+| 2026-12-30 | [VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code](https://arxiv.org/abs/2612.48731) | Hongcheng Gao, Zelin Zheng, Alex Zhou, et al. | cs.RO | Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.48731) / [pdf](https://arxiv.org/pdf/2612.48731) |
+| 2026-12-30 | [ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation](https://arxiv.org/abs/2612.48670) | Ziyu Wei, Ziqin Wang, Liyao Wang, et al. | cs.RO, cs.AI | Hand-Object Interaction, Human Demonstration, Human-to-Robot | [abs](https://arxiv.org/abs/2612.48670) / [pdf](https://arxiv.org/pdf/2612.48670) |
+| 2026-12-30 | [Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision](https://arxiv.org/abs/2612.48653) | Jiachen Zeng, Xiaoxiao Long | cs.RO, cs.LG | Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.48653) / [pdf](https://arxiv.org/pdf/2612.48653) |
+| 2026-12-30 | [PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos](https://arxiv.org/abs/2612.48124) | Jiahe Zhu, Boyao Zhou, Shunyuan Zheng, et al. | cs.CV | Egocentric, Hand-Object Interaction, Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.48124) / [pdf](https://arxiv.org/pdf/2612.48124) |
+| 2026-12-30 | [WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model](https://arxiv.org/abs/2612.48085) | Guanjie Chen, Runjia Qian, Zile Wang, et al. | cs.RO, cs.AI, cs.CV | Egocentric, Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.48085) / [pdf](https://arxiv.org/pdf/2612.48085) |
+| 2026-12-30 | [MAD: A New Dataset and Challenge for Maintenance Action Understanding](https://arxiv.org/abs/2612.47990) | Said Naamneh, Nour Atamni, Boraq Madi, et al. | cs.CV | Egocentric | [abs](https://arxiv.org/abs/2612.47990) / [pdf](https://arxiv.org/pdf/2612.47990) |
+| 2026-12-30 | [OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers](https://arxiv.org/abs/2612.47947) | Philip Niu, Xiaofeng Han, Sylvie Pan, et al. | cs.RO | Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.47947) / [pdf](https://arxiv.org/pdf/2612.47947) |
+| 2026-12-30 | [EgoHID: Video-based Human Identification from an Egocentric Perspective](https://arxiv.org/abs/2612.47925) | Shiwen Cao, Chuanfu Shen, Zirui Zhou, et al. | cs.CV | Egocentric | [abs](https://arxiv.org/abs/2612.47925) / [pdf](https://arxiv.org/pdf/2612.47925) |
+| 2026-12-30 | [Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory](https://arxiv.org/abs/2612.47753) | Qing Su, Jiaxin Yuan, Shihao Ji | cs.CV, cs.AI, cs.LG | Egocentric | [abs](https://arxiv.org/abs/2612.47753) / [pdf](https://arxiv.org/pdf/2612.47753) |
+| 2026-12-30 | [Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.47654) | Jingsheng Shi, Yakun Shi | cs.RO | Egocentric | [abs](https://arxiv.org/abs/2612.47654) / [pdf](https://arxiv.org/pdf/2612.47654) |
 | 2026-12-29 | [Unlocking reliable dexterous manipulation from real-world online learning through a soft hand](https://arxiv.org/abs/2612.47051) | Longyan Wu, Jieji Ren, Jun Jiang, et al. | cs.RO | Affordance / Contact | [abs](https://arxiv.org/abs/2612.47051) / [pdf](https://arxiv.org/pdf/2612.47051) |
 | 2026-12-29 | [TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision](https://arxiv.org/abs/2612.46920) | Julia Tomas-Barba, Alejandro Perez-Yus, Jesus Bermudez-Cameo | cs.CV | Egocentric | [abs](https://arxiv.org/abs/2612.46920) / [pdf](https://arxiv.org/pdf/2612.46920) |
 | 2026-12-29 | [Reading Behavior from Frozen Video Tokens via Structured Slot Readouts](https://arxiv.org/abs/2612.46810) | Yiwen Zhu, Shuo Liu, Jinyi Liu, et al. | cs.CV, cs.LG | Hand-Object Interaction | [abs](https://arxiv.org/abs/2612.46810) / [pdf](https://arxiv.org/pdf/2612.46810) |

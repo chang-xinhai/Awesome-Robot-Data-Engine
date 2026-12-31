@@ -4,12 +4,24 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-31 · **Papers:** 3644 · **Unique arXiv IDs:** 3644
+**Coverage:** 2025-01-01 to 2026-12-31 · **Papers:** 3656 · **Unique arXiv IDs:** 3656
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-30 | [Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation](https://arxiv.org/abs/2612.48815) | Chen Gao, Ke Jin, Yuhang Zheng, et al. | cs.RO, cs.CV | World Simulator | [abs](https://arxiv.org/abs/2612.48815) / [pdf](https://arxiv.org/pdf/2612.48815) |
+| 2026-12-30 | [AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI](https://arxiv.org/abs/2612.48312) | Rongkang Chen, Yuchen Kang, Lei Yi | cs.RO, cs.AI, cs.CV | Simulation Data, Task / Scene Generation | [abs](https://arxiv.org/abs/2612.48312) / [pdf](https://arxiv.org/pdf/2612.48312) |
+| 2026-12-30 | [CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment](https://arxiv.org/abs/2612.48262) | Chang Wu, Yuqi Zhu, Gang He, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.48262) / [pdf](https://arxiv.org/pdf/2612.48262) |
+| 2026-12-30 | [VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies](https://arxiv.org/abs/2612.48206) | Yunfei Feng, Chunyi Li, Shengyu Guo, et al. | cs.RO, cs.AI, cs.CV | Simulation Data | [abs](https://arxiv.org/abs/2612.48206) / [pdf](https://arxiv.org/pdf/2612.48206) |
+| 2026-12-30 | [ThinkTime-Bench: How Fast Must a Robot Think?](https://arxiv.org/abs/2612.48092) | Junheng Liang, Yuhang Yao, Tianyu Shi, et al. | cs.RO | Simulation Data | [abs](https://arxiv.org/abs/2612.48092) / [pdf](https://arxiv.org/pdf/2612.48092) |
+| 2026-12-30 | [ActMirror: Agentic Real2Sim Reconstruction from Monocular Manipulation Videos](https://arxiv.org/abs/2612.48047) | Tianyu Xiong, Yi Lu, Qiu Shen, et al. | cs.CV | Sim-to-Real | [abs](https://arxiv.org/abs/2612.48047) / [pdf](https://arxiv.org/pdf/2612.48047) |
+| 2026-12-30 | [Game as Environment: Advancing Spatial Reasoning in VLMs with a 3D Open-World Game](https://arxiv.org/abs/2612.47971) | Zecong Tang, Qing Zong, Junhao Shen, et al. | cs.CV | Simulation Data, Task / Scene Generation | [abs](https://arxiv.org/abs/2612.47971) / [pdf](https://arxiv.org/pdf/2612.47971) |
+| 2026-12-30 | [RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](https://arxiv.org/abs/2612.47917) | Dooyeol Koh, Yeong Sang Park, Jieyeon Woo, et al. | cs.RO | Sim-to-Real, Digital Twin / Real-to-Sim | [abs](https://arxiv.org/abs/2612.47917) / [pdf](https://arxiv.org/pdf/2612.47917) |
+| 2026-12-30 | [TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation](https://arxiv.org/abs/2612.47800) | Chak-Wing Mak, Zewen Yang, Xiaojie Zhang, et al. | cs.RO, cs.LG | Simulation Data, Sim-to-Real | [abs](https://arxiv.org/abs/2612.47800) / [pdf](https://arxiv.org/pdf/2612.47800) |
+| 2026-12-30 | [MoSt-GS: Physics-Based Monocular Reconstruction of Motion and Internal Stress with Gaussian Splatting](https://arxiv.org/abs/2612.47768) | Chao He, Bruce X. B. Yu, YuHao Guo, et al. | cs.CV | Digital Twin / Real-to-Sim | [abs](https://arxiv.org/abs/2612.47768) / [pdf](https://arxiv.org/pdf/2612.47768) |
+| 2026-12-30 | [A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot](https://arxiv.org/abs/2612.47760) | Yichen Jiang, Tian Lyu, Hong Cheng, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.47760) / [pdf](https://arxiv.org/pdf/2612.47760) |
+| 2026-12-30 | [Where There's a Preference, There's a Way: Embodiment-Aware, Language-Guided Off-Road Planning](https://arxiv.org/abs/2612.47557) | Pranay Meshram, Jillian Manjarrez Guerrero, Chengxi Luo, et al. | cs.RO | Digital Twin / Real-to-Sim | [abs](https://arxiv.org/abs/2612.47557) / [pdf](https://arxiv.org/pdf/2612.47557) |
 | 2026-12-29 | [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://arxiv.org/abs/2612.47164) | Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, et al. | cs.RO, cs.AI | Simulation Data | [abs](https://arxiv.org/abs/2612.47164) / [pdf](https://arxiv.org/pdf/2612.47164) |
 | 2026-12-29 | [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093) | Lei Huang, Abhay Deshpande, Samuel M. Batema, et al. | cs.RO | Simulation Data, World Simulator | [abs](https://arxiv.org/abs/2612.47093) / [pdf](https://arxiv.org/pdf/2612.47093) |
 | 2026-12-29 | [RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors](https://arxiv.org/abs/2612.46448) | Sven Hinderer, Bin Yang | cs.RO, eess.SP | Simulation Data | [abs](https://arxiv.org/abs/2612.46448) / [pdf](https://arxiv.org/pdf/2612.46448) |
