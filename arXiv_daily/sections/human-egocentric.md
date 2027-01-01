@@ -4,12 +4,20 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 3032 · **Unique arXiv IDs:** 3032
+**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 3040 · **Unique arXiv IDs:** 3040
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-31 | [LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees](https://arxiv.org/abs/2612.50728) | Yoshihiro Sato, Sunhwi Kang, Katsushi Ikeuchi | cs.RO, cs.AI | Human Demonstration, Imitation from Observation | [abs](https://arxiv.org/abs/2612.50728) / [pdf](https://arxiv.org/pdf/2612.50728) |
+| 2026-12-31 | [TraceForcing: Learning from Persistent Interaction Traces for Fine-Grained Hand-Object Interaction Video Understanding](https://arxiv.org/abs/2612.49989) | Juntong Li, Lingwei Dang, Shenghui Huang, et al. | cs.CV | Hand-Object Interaction, Affordance / Contact | [abs](https://arxiv.org/abs/2612.49989) / [pdf](https://arxiv.org/pdf/2612.49989) |
+| 2026-12-31 | [Read, Act, Check: A Code-Writing Robot Agent with Task Knowledge from Human Demonstrations](https://arxiv.org/abs/2612.49828) | Sheng Wang, Yong Yin, Yiyang Yu, et al. | cs.RO | Human Demonstration | [abs](https://arxiv.org/abs/2612.49828) / [pdf](https://arxiv.org/pdf/2612.49828) |
+| 2026-12-30 | [ASTER: Interaction Pretraining for Video World Simulator](https://arxiv.org/abs/2612.49319) | Haoyang Li, Yu-Wei Chao, Zhaoshuo Li, et al. | cs.CV, cs.RO | Human Video | [abs](https://arxiv.org/abs/2612.49319) / [pdf](https://arxiv.org/pdf/2612.49319) |
+| 2026-12-30 | [OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control](https://arxiv.org/abs/2612.49308) | Zuojin Tang, Yunchuan Peng, Jingzhou You, et al. | cs.RO, cs.AI | Egocentric, Human Video | [abs](https://arxiv.org/abs/2612.49308) / [pdf](https://arxiv.org/pdf/2612.49308) |
+| 2026-12-30 | [Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA](https://arxiv.org/abs/2612.49238) | Olivier Sagit | cs.LG, cs.NE, cs.RO | Egocentric | [abs](https://arxiv.org/abs/2612.49238) / [pdf](https://arxiv.org/pdf/2612.49238) |
+| 2026-12-30 | [SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild](https://arxiv.org/abs/2612.49221) | Xinhai Chang, Ziyi Zhao, Yang Bai, et al. | cs.CV | Egocentric, Human Video, Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.49221) / [pdf](https://arxiv.org/pdf/2612.49221) |
+| 2026-12-30 | [Ora: Real-Time, Long-Context Robot Intelligence](https://arxiv.org/abs/2612.49210) | Haoru Xue, Tonghe Zhang, Douglas Chen, et al. | cs.RO | Human Video | [abs](https://arxiv.org/abs/2612.49210) / [pdf](https://arxiv.org/pdf/2612.49210) |
 | 2026-12-30 | [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157) | Xuchuan Chen, Zekun Qi, Yintianrun Zhang, et al. | cs.RO, cs.AI, cs.CV | Egocentric, Hand-Object Interaction, Human Video, Human Demonstration, Affordance / Contact | [abs](https://arxiv.org/abs/2612.49157) / [pdf](https://arxiv.org/pdf/2612.49157) |
 | 2026-12-30 | [Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective](https://arxiv.org/abs/2612.49009) | Sheikh Waqas Akhtar | cs.RO, cs.LG | Affordance / Contact | [abs](https://arxiv.org/abs/2612.49009) / [pdf](https://arxiv.org/pdf/2612.49009) |
 | 2026-12-30 | [VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code](https://arxiv.org/abs/2612.48731) | Hongcheng Gao, Zelin Zheng, Alex Zhou, et al. | cs.RO | Tracking / Reconstruction | [abs](https://arxiv.org/abs/2612.48731) / [pdf](https://arxiv.org/pdf/2612.48731) |

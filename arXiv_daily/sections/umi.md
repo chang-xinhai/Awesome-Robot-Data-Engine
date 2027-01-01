@@ -4,12 +4,14 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 133 · **Unique arXiv IDs:** 133
+**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 135 · **Unique arXiv IDs:** 135
 
 ## 2026-12
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-31 | [DUO: Doubling Dexterity with Double the DoFs](https://arxiv.org/abs/2612.50302) | Hunter Tsai, Rishabh Garg, Henry Tsai, et al. | cs.RO | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.50302) / [pdf](https://arxiv.org/pdf/2612.50302) |
+| 2026-12-30 | [SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild](https://arxiv.org/abs/2612.49221) | Xinhai Chang, Ziyi Zhao, Yang Bai, et al. | cs.CV | In-the-Wild Teaching | [abs](https://arxiv.org/abs/2612.49221) / [pdf](https://arxiv.org/pdf/2612.49221) |
 | 2026-12-28 | [Real-Time Action Chunking for Relative-Action Robot Policies](https://arxiv.org/abs/2612.44153) | Anlan Yu, Zaishu Chen, Shanshan Wang, et al. | cs.RO | Robot-Free Demonstration | [abs](https://arxiv.org/abs/2612.44153) / [pdf](https://arxiv.org/pdf/2612.44153) |
 | 2026-12-26 | [CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object](https://arxiv.org/abs/2612.42946) | Sunny Raj, Sumit Kumar Jha | cs.RO, cs.AI | Wrist-Sensor Demonstration | [abs](https://arxiv.org/abs/2612.42946) / [pdf](https://arxiv.org/pdf/2612.42946) |
 | 2026-12-23 | [PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning](https://arxiv.org/abs/2612.39576) | Haoran Qin, Yunzhi Wu, Minghui Lin, et al. | cs.RO | Universal Manipulation Interface | [abs](https://arxiv.org/abs/2612.39576) / [pdf](https://arxiv.org/pdf/2612.39576) |
