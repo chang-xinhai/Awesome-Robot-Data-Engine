@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 135 · **Unique arXiv IDs:** 135
+**Coverage:** 2025-01-01 to 2027-01-02 · **Papers:** 135 · **Unique arXiv IDs:** 135
 
 ## 2026-12
 
